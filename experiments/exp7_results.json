@@ -1,0 +1,90 @@
+{
+  "device": "cuda",
+  "elapsed_sec": 183.03,
+  "part_a_exact_closed_loop": {
+    "schmidt_rank_AB_before": 2,
+    "schmidt_rank_AB_after": 1,
+    "rho_A1_diag": [
+      0.5,
+      0.5
+    ],
+    "rho_B1_after_noise_and_psi": [
+      0.0,
+      1.0
+    ],
+    "rho_B1_uncertain_rule_mix_0.8": [
+      0.1,
+      0.9
+    ],
+    "rho_D1_soft_preserved": [
+      0.25,
+      0.75
+    ],
+    "d2_C_plus_after_SpHTMA_tau1e4": 2.5e-05,
+    "d2_C_plus_after_SpHTMA_crys": 0.0,
+    "rho_C2_unnormalized_trace": 0.4999000099999998,
+    "rho_F3_unnormalized_diag_crys": [
+      0.0,
+      0.4999000099999998
+    ],
+    "d3_F_plus_equal_tau": 0.19999599688012654,
+    "d3_F_plus_crys_via_homogeneous_alpha": 0.0,
+    "d3_F_minus_crys_via_homogeneous_alpha": 0.9998999899990003
+  },
+  "part_b_neural_rule_composition": {
+    "S_CTCA_Ours": {
+      "params": 293,
+      "id_mse": 0.00649691386691605,
+      "ood_unseen_comp_mse": 0.01778001058846712,
+      "ood_unseen_comp_mse_std": 0.008272259784018108,
+      "ood_BCF_exact_acc": 0.7762962977091471,
+      "ood_BCF_exact_acc_std": 0.08714007764711146,
+      "ood_soft_D_mae": 7.490316959272528e-09
+    },
+    "External_Glued_MLP": {
+      "params": 2295,
+      "id_mse": 8.360057472600602e-05,
+      "ood_unseen_comp_mse": 0.05795139198501905,
+      "ood_unseen_comp_mse_std": 0.02943842240372302,
+      "ood_BCF_exact_acc": 0.5959259271621704,
+      "ood_BCF_exact_acc_std": 0.09661024787646258,
+      "ood_soft_D_mae": 0.030201780299345653
+    },
+    "ColStoch_RNN": {
+      "params": 652,
+      "id_mse": 4.313989726748938e-05,
+      "ood_unseen_comp_mse": 0.027537646392981213,
+      "ood_unseen_comp_mse_std": 0.007934251004295297,
+      "ood_BCF_exact_acc": 0.7125185132026672,
+      "ood_BCF_exact_acc_std": 0.009974992544836083,
+      "ood_soft_D_mae": 0.009152316798766455
+    },
+    "DeltaProduct": {
+      "params": 504,
+      "id_mse": 5.2873778865129374e-05,
+      "ood_unseen_comp_mse": 0.04577407551308473,
+      "ood_unseen_comp_mse_std": 0.03507803885358459,
+      "ood_BCF_exact_acc": 0.6551111141840616,
+      "ood_BCF_exact_acc_std": 0.10204637915115125,
+      "ood_soft_D_mae": 0.00974612838278214
+    },
+    "VSA_HRR_Resonator": {
+      "params": 1196,
+      "id_mse": 8.198257758825396e-05,
+      "ood_unseen_comp_mse": 0.10967340071996053,
+      "ood_unseen_comp_mse_std": 0.01915046876152357,
+      "ood_BCF_exact_acc": 0.36985185742378235,
+      "ood_BCF_exact_acc_std": 0.004497212793668774,
+      "ood_soft_D_mae": 0.11397320528825124
+    },
+    "Transformer_2L": {
+      "params": 4948,
+      "id_mse": 4.55815340198266e-05,
+      "ood_unseen_comp_mse": 0.07341486712296803,
+      "ood_unseen_comp_mse_std": 0.016845261099347593,
+      "ood_BCF_exact_acc": 0.40466668208440143,
+      "ood_BCF_exact_acc_std": 0.03960671210536587,
+      "ood_soft_D_mae": 0.04243303028245767
+    }
+  }
+}

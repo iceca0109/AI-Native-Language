@@ -1,0 +1,248 @@
+{
+  "device": "cuda",
+  "elapsed_sec": 1894.65,
+  "part_a1_counterexamples": {
+    "CE_R2_1_ST_FW": {
+      "k=3": {
+        "autograd": 2.125,
+        "closed_form": 2.125,
+        "abs_err": 0.0
+      },
+      "k=4": {
+        "autograd": 3.8125,
+        "closed_form": 3.8125,
+        "abs_err": 0.0
+      },
+      "k=8": {
+        "autograd": 24.37890625,
+        "closed_form": 24.37890625,
+        "abs_err": 0.0
+      },
+      "k=12": {
+        "autograd": 128.496337890625,
+        "closed_form": 128.496337890625,
+        "abs_err": 0.0
+      },
+      "k=16": {
+        "autograd": 655.5908355712891,
+        "closed_form": 655.5908355712891,
+        "abs_err": 0.0
+      }
+    },
+    "CE_R2_2_LME_vs_SpTrop": {
+      "R=10": {
+        "LME_val": 1.1989476260934173,
+        "LME_pred": 1.1989476363991853,
+        "SpTrop_val": 0.0,
+        "SpTrop_opt_grad": 1.0
+      },
+      "R=100": {
+        "LME_val": 2.307560155362959,
+        "LME_pred": 2.30756025842063,
+        "SpTrop_val": 0.0,
+        "SpTrop_opt_grad": 1.0
+      },
+      "R=1000": {
+        "LME_val": 3.4543763590818606,
+        "LME_pred": 3.45437738965761,
+        "SpTrop_val": 0.0,
+        "SpTrop_opt_grad": 1.0
+      }
+    },
+    "CE_R2_3a_non_assoc": {
+      "left": -0.265625,
+      "left_exact": -0.265625,
+      "right": -0.2822265625,
+      "right_exact": -0.2822265625,
+      "simultaneous": -0.25,
+      "sim_exact": -0.25
+    },
+    "CE_R2_3b_diamond_horn": {
+      "L=4": {
+        "additive_body_grad_sum": 16.0,
+        "exact_2^L": 16.0,
+        "sp_htma_grad_sum": 1.0
+      },
+      "L=8": {
+        "additive_body_grad_sum": 256.0,
+        "exact_2^L": 256.0,
+        "sp_htma_grad_sum": 1.0
+      },
+      "L=12": {
+        "additive_body_grad_sum": 4096.0,
+        "exact_2^L": 4096.0,
+        "sp_htma_grad_sum": 1.0
+      }
+    }
+  },
+  "part_a2_tropical_stress_10pct_noise": {
+    "Sp_HTMA_annealed": {
+      "params": 4160,
+      "test_soft_acc": 0.9928333163261414,
+      "test_crys_acc": 0.992799977461497,
+      "test_crys_std": 0.0019239743369820785,
+      "ood_crys_acc": 0.9887999693552653,
+      "ood_crys_std": 0.0013533753608594996
+    },
+    "ST_Softmin_HTMA": {
+      "params": 4160,
+      "test_soft_acc": 0.9575833082199097,
+      "test_crys_acc": 0.9575833082199097,
+      "test_crys_std": 0.024164202693469035,
+      "ood_crys_acc": 0.8569166461626688,
+      "ood_crys_std": 0.09396719365017858
+    },
+    "LME_HTMA": {
+      "params": 4160,
+      "test_soft_acc": 0.9401166439056396,
+      "test_crys_acc": 0.9401166439056396,
+      "test_crys_std": 0.002740237708706818,
+      "ood_crys_acc": 0.7909833192825317,
+      "ood_crys_std": 0.0011664378591617023
+    },
+    "Linear_SoftBF_HTMA": {
+      "params": 4160,
+      "test_soft_acc": 0.9885499676068624,
+      "test_crys_acc": 0.9887166221936544,
+      "test_crys_std": 0.0017128589346802525,
+      "ood_crys_acc": 0.9839999675750732,
+      "ood_crys_std": 0.003765622634603732
+    },
+    "Clamped_SoftFW_2SAT": {
+      "params": 1024,
+      "test_soft_acc": 0.9865166346232096,
+      "test_crys_acc": 0.9868333141009012,
+      "test_crys_std": 0.00040892392653017696,
+      "ood_crys_acc": 0.9782999753952026,
+      "ood_crys_std": 0.002168352102795917
+    }
+  },
+  "part_b_same_semantics_10pct_noise": {
+    "N=600": {
+      "Sp_HTMA": {
+        "params": 4160,
+        "test_soft_acc": 0.9839999675750732,
+        "test_crys_acc": 0.9841166536013285,
+        "test_crys_std": 0.003439082294862782,
+        "ood_crys_acc": 0.9735833207766215,
+        "ood_crys_std": 0.002120279205548627
+      },
+      "ProbCircuit_NoisyOR": {
+        "params": 4096,
+        "test_soft_acc": 0.9401166439056396,
+        "test_crys_acc": 0.9401166439056396,
+        "test_crys_std": 0.002740237708706818,
+        "ood_crys_acc": 0.7909833192825317,
+        "ood_crys_std": 0.0011664378591617023
+      },
+      "VSA_HRR_Bipolar": {
+        "params": 9034,
+        "test_soft_acc": 0.9833666284879049,
+        "test_crys_acc": 0.9833666284879049,
+        "test_crys_std": 0.0006637315041957506,
+        "ood_crys_acc": 0.9699833194414774,
+        "ood_crys_std": 0.006558618860042303
+      },
+      "Matched_MLP": {
+        "params": 6922,
+        "test_soft_acc": 0.8781833052635193,
+        "test_crys_acc": 0.8781833052635193,
+        "test_crys_std": 0.009385212735562056,
+        "ood_crys_acc": 0.8532666365305582,
+        "ood_crys_std": 0.012721519558547296
+      },
+      "Matched_Transformer": {
+        "params": 12153,
+        "test_soft_acc": 0.9865666230519613,
+        "test_crys_acc": 0.9865666230519613,
+        "test_crys_std": 0.0008259641889565368,
+        "ood_crys_acc": 0.9787999788920084,
+        "ood_crys_std": 0.0017753031700901427
+      }
+    },
+    "N=2000": {
+      "Sp_HTMA": {
+        "params": 4160,
+        "test_soft_acc": 0.990149974822998,
+        "test_crys_acc": 0.9897833069165548,
+        "test_crys_std": 0.0010957054978401176,
+        "ood_crys_acc": 0.9834499756495158,
+        "ood_crys_std": 0.0016588140226598094
+      },
+      "ProbCircuit_NoisyOR": {
+        "params": 4096,
+        "test_soft_acc": 0.9709999561309814,
+        "test_crys_acc": 0.9709999561309814,
+        "test_crys_std": 0.017876293921958147,
+        "ood_crys_acc": 0.9191166361172994,
+        "ood_crys_std": 0.08001629583658686
+      },
+      "VSA_HRR_Bipolar": {
+        "params": 9034,
+        "test_soft_acc": 0.9837499856948853,
+        "test_crys_acc": 0.9837499856948853,
+        "test_crys_std": 0.00269194581289991,
+        "ood_crys_acc": 0.9760833183924357,
+        "ood_crys_std": 0.004131453233167411
+      },
+      "Matched_MLP": {
+        "params": 6922,
+        "test_soft_acc": 0.919866661230723,
+        "test_crys_acc": 0.919866661230723,
+        "test_crys_std": 0.011241768959948094,
+        "ood_crys_acc": 0.9147666494051615,
+        "ood_crys_std": 0.011027431430808164
+      },
+      "Matched_Transformer": {
+        "params": 12153,
+        "test_soft_acc": 0.9917499621709188,
+        "test_crys_acc": 0.9917499621709188,
+        "test_crys_std": 0.0038401428400119926,
+        "ood_crys_acc": 0.9871499935785929,
+        "ood_crys_std": 0.004453652249008013
+      }
+    },
+    "N=6000": {
+      "Sp_HTMA": {
+        "params": 4160,
+        "test_soft_acc": 0.9943833152453104,
+        "test_crys_acc": 0.9943333069483439,
+        "test_crys_std": 0.0012119761958512294,
+        "ood_crys_acc": 0.9910333156585693,
+        "ood_crys_std": 0.003466597720389677
+      },
+      "ProbCircuit_NoisyOR": {
+        "params": 4096,
+        "test_soft_acc": 0.9870666265487671,
+        "test_crys_acc": 0.9870666265487671,
+        "test_crys_std": 0.0013689083644798977,
+        "ood_crys_acc": 0.981499989827474,
+        "ood_crys_std": 0.00045460719637993325
+      },
+      "VSA_HRR_Bipolar": {
+        "params": 9034,
+        "test_soft_acc": 0.9894833167394003,
+        "test_crys_acc": 0.9894833167394003,
+        "test_crys_std": 0.0019690742288203974,
+        "ood_crys_acc": 0.9827666481335958,
+        "ood_crys_std": 0.0027308031376040032
+      },
+      "Matched_MLP": {
+        "params": 6922,
+        "test_soft_acc": 0.9726499716440836,
+        "test_crys_acc": 0.9726499716440836,
+        "test_crys_std": 0.003359310984411926,
+        "ood_crys_acc": 0.9684666395187378,
+        "ood_crys_std": 0.003745279755282564
+      },
+      "Matched_Transformer": {
+        "params": 12153,
+        "test_soft_acc": 0.9897499680519104,
+        "test_crys_acc": 0.9897499680519104,
+        "test_crys_std": 0.003676975357787417,
+        "ood_crys_acc": 0.9847333232561747,
+        "ood_crys_std": 0.004900393690137973
+      }
+    }
+  }
+}
