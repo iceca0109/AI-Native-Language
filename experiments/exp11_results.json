@@ -1,0 +1,177 @@
+{
+  "device": "cuda",
+  "gpu_name": "NVIDIA GeForce RTX 4050 Laptop GPU",
+  "elapsed_sec": 215.35165929980576,
+  "part_a_nobptt_learning": {
+    "gradient_fidelity": {
+      "Phantom_IFT_K1": {
+        "cos_sim": 0.0004340708249467127,
+        "rel_err": 0.9999999293413736
+      },
+      "Phantom_IFT_K3": {
+        "cos_sim": 0.029242303778615822,
+        "rel_err": 0.9996881160878791
+      },
+      "Phantom_IFT_K5": {
+        "cos_sim": 0.9955027666312402,
+        "rel_err": 0.8121565133259858
+      },
+      "O_EP_valid_0.05tau": {
+        "beta_over_tau": 0.05,
+        "cos_sim": 0.9999999999999903,
+        "rel_err": 3.516429403556718e-05
+      },
+      "O_EP_valid_0.10tau": {
+        "beta_over_tau": 0.1,
+        "cos_sim": 0.9999999999999905,
+        "rel_err": 0.00015447715990046503
+      },
+      "O_EP_violated_5.0tau": {
+        "beta_over_tau": 5.0,
+        "cos_sim": 0.9999999999999767,
+        "rel_err": 0.4647239488230157
+      }
+    },
+    "vram_scaling": {
+      "T_10": {
+        "BPTT": {
+          "peak_vram_mb": 757.5732421875,
+          "step_ms": 87.42540003731847
+        },
+        "Phantom_IFT_K3": {
+          "peak_vram_mb": 264.06689453125,
+          "step_ms": 21.709700115025043
+        },
+        "O_EP": {
+          "peak_vram_mb": 108.56005859375,
+          "step_ms": 32.808399759233
+        }
+      },
+      "T_25": {
+        "BPTT": {
+          "peak_vram_mb": 1880.1171875,
+          "step_ms": 126.67600018903613
+        },
+        "Phantom_IFT_K3": {
+          "peak_vram_mb": 269.56689453125,
+          "step_ms": 46.39780009165406
+        },
+        "O_EP": {
+          "peak_vram_mb": 113.06005859375,
+          "step_ms": 73.89090023934841
+        }
+      },
+      "T_50": {
+        "BPTT": {
+          "peak_vram_mb": 3742.6904296875,
+          "step_ms": 296.36939987540245
+        },
+        "Phantom_IFT_K3": {
+          "peak_vram_mb": 269.56689453125,
+          "step_ms": 56.353399995714426
+        },
+        "O_EP": {
+          "peak_vram_mb": 113.06005859375,
+          "step_ms": 142.89540005847812
+        }
+      },
+      "T_100": {
+        "BPTT": {
+          "peak_vram_mb": 7467.8369140625,
+          "step_ms": 5585.18880000338
+        },
+        "Phantom_IFT_K3": {
+          "peak_vram_mb": 269.56689453125,
+          "step_ms": 277.3385997861624
+        },
+        "O_EP": {
+          "peak_vram_mb": 113.06005859375,
+          "step_ms": 288.51950028911233
+        }
+      }
+    },
+    "e2e_training": {
+      "BPTT": {
+        "fwd_acc": 0.9977679252624512,
+        "tollens_acc": 0.6999999999999998,
+        "train_sec": 10.851071266457438
+      },
+      "Phantom_IFT_K3": {
+        "fwd_acc": 1.0,
+        "tollens_acc": 0.8000000000000002,
+        "train_sec": 5.152102500200272
+      },
+      "O_EP": {
+        "fwd_acc": 0.9709821939468384,
+        "tollens_acc": 0.6,
+        "train_sec": 13.30474333340923
+      }
+    }
+  },
+  "part_b1_phmon_cycliclock": {
+    "phmon_stiffness_trame": {
+      "stiffness_ratio": 50.0,
+      "explicit_fb_diverged": true,
+      "cayley_resolvent_err": 7.605382410289659e-12,
+      "trame_rel_grad_err": 6.82027272270412e-12
+    },
+    "cycliclock_extrap_L1024": [
+      {
+        "q": 11,
+        "SingleStage_BPTT": {
+          "pass_rate_L1024": 0.1,
+          "mean_margin_L1024": -1.7362029790739908
+        },
+        "SingleStage_Cayley": {
+          "pass_rate_L1024": 0.1,
+          "mean_margin_L1024": -1.736231271212531
+        },
+        "PHMON_MultiPhase_Bank_LongOnly": {
+          "pass_rate_L1024": 1.0,
+          "mean_margin_L1024": 0.15254699838702757
+        },
+        "MultiScale_Bidir_Midpoint": {
+          "pass_rate_L1024": 1.0,
+          "mean_margin_L1024": 0.13327152279614213
+        }
+      },
+      {
+        "q": 23,
+        "SingleStage_BPTT": {
+          "pass_rate_L1024": 0.0,
+          "mean_margin_L1024": -1.9541395447885463
+        },
+        "SingleStage_Cayley": {
+          "pass_rate_L1024": 0.0,
+          "mean_margin_L1024": -1.9223320070661543
+        },
+        "PHMON_MultiPhase_Bank_LongOnly": {
+          "pass_rate_L1024": 0.0,
+          "mean_margin_L1024": -1.9879856192579481
+        },
+        "MultiScale_Bidir_Midpoint": {
+          "pass_rate_L1024": 1.0,
+          "mean_margin_L1024": 0.025436636491563823
+        }
+      }
+    ]
+  },
+  "part_b2_gauge_fixed_r2_ood": {
+    "R2_Unstructured_SCTCA": {
+      "params": 261,
+      "id_acc": 0.9770000100135803,
+      "ood_acc": 0.8967777967453003,
+      "ood_acc_std": 0.07355302966118181,
+      "ood_mse": 0.00899089672602713,
+      "soft_d_mae": 0.0
+    },
+    "R3_GaugeFixed_Adjoint_SCTCA": {
+      "params": 69,
+      "id_acc": 0.9853333353996276,
+      "ood_acc": 0.9461111187934875,
+      "ood_acc_std": 0.06774679710691824,
+      "ood_mse": 0.005863916469161267,
+      "soft_d_mae": 0.0
+    }
+  }
+}

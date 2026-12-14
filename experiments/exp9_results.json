@@ -1,0 +1,76 @@
+{
+  "device": "cuda",
+  "gpu_name": "NVIDIA GeForce RTX 4050 Laptop GPU",
+  "elapsed_sec": 100.07827370008454,
+  "part_a_topdown_revision": {
+    "Sensory-Only MLP": {
+      "params": 897,
+      "sig_0.6": 0.9137369990348816,
+      "sig_1.0": 0.7967448035875956,
+      "sig_1.4": 0.708007832368215,
+      "sig_1.8": 0.647656261920929
+    },
+    "Uni-Enc + Sp-HTMA": {
+      "params": 905,
+      "sig_0.6": 0.879687507947286,
+      "sig_1.0": 0.779296875,
+      "sig_1.4": 0.698828121026357,
+      "sig_1.8": 0.649414082368215
+    },
+    "Transformer (3L, ID-Noise)": {
+      "params": 40841,
+      "sig_0.6": 0.9563802282015482,
+      "sig_1.0": 0.9067057172457377,
+      "sig_1.4": 0.8546224037806193,
+      "sig_1.8": 0.807421882947286
+    },
+    "B-FECA-TRW (Ours)": {
+      "params": 915,
+      "sig_0.6": 0.9553385575612386,
+      "sig_1.0": 0.885546882947286,
+      "sig_1.4": 0.822265625,
+      "sig_1.8": 0.7707682251930237
+    }
+  },
+  "part_b_povm_and_adjoint": {
+    "B1_retrodiction": {
+      "schmidt_rank_before": 1,
+      "schmidt_rank_after": 2,
+      "mutual_info_bits_before": -5.770652503983734e-12,
+      "mutual_info_bits_after": 0.9999999999942294,
+      "rho_retro_diag": [
+        0.5,
+        0.0,
+        0.0,
+        0.5
+      ]
+    },
+    "B2_gibbs_choi_stability": {
+      "naive_eigh_degenerate_has_nan": true,
+      "gibbs_choi_hard_conflict_has_nan": false,
+      "dF_conflict": 9.861370563888011,
+      "dF_compatible": 0.0,
+      "contradiction_readout_c_q_conflict": 0.9996148030650205,
+      "contradiction_readout_c_q_compat": 0.11920292202211755,
+      "assoc_err_gibbs_choi": 0.0,
+      "assoc_err_naive_sandwich": 0.011463779615866313
+    },
+    "B3_multiturn_observation_1000trials": {
+      "POVM_Luders_Ours": {
+        "MI_conservation_bits": 0.9999999999942293,
+        "unknown_abstention_AUROC": 1.0,
+        "post_cond_B_acc": 1.0
+      },
+      "Marginal_Softmax": {
+        "MI_conservation_bits": -5.770652503983735e-12,
+        "unknown_abstention_AUROC": 1.0,
+        "post_cond_B_acc": 0.5066666666666667
+      },
+      "Argmax_Collapse": {
+        "MI_conservation_bits": -1.4428232973189604e-12,
+        "unknown_abstention_AUROC": 0.5,
+        "post_cond_B_acc": 0.492
+      }
+    }
+  }
+}

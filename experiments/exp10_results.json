@@ -1,0 +1,138 @@
+{
+  "device": "cuda",
+  "gpu_name": "NVIDIA GeForce RTX 4050 Laptop GPU",
+  "elapsed_sec": 8.4859096002765,
+  "part_a_multihop_memory": {
+    "S_50": {
+      "convex_harm": {
+        "acc": 1.0,
+        "pos_mean_prob": 0.8072399298350016,
+        "neg_mean_prob": 0.1978161334991455,
+        "distractor_exact_zero_frac": 0.9989130695660909,
+        "mean_distractor_gate": 0.0009816660846505936,
+        "ms": 153.43210007995367
+      },
+      "deadzone_no_key": {
+        "acc": 0.5,
+        "pos_mean_prob": 0.1978161334991455,
+        "neg_mean_prob": 0.1978161334991455,
+        "distractor_exact_zero_frac": 1.0,
+        "mean_distractor_gate": 0.0,
+        "ms": 45.30770005658269
+      },
+      "softmax_hopfield": {
+        "acc": 0.9277778069178263,
+        "pos_mean_prob": 0.7785328427950541,
+        "neg_mean_prob": 0.18243957807620367,
+        "distractor_exact_zero_frac": 0.0,
+        "mean_distractor_gate": 0.03801503901680311,
+        "ms": 44.42083338896433
+      },
+      "single_step_rag": {
+        "acc": 0.5250000258286794,
+        "pos_mean_prob": 0.28534730275472003,
+        "neg_mean_prob": 0.29047489662965137,
+        "distractor_exact_zero_frac": 0.9670893947283427,
+        "mean_distractor_gate": 0.03291062886516253,
+        "ms": 48.51733334362507
+      }
+    },
+    "S_200": {
+      "convex_harm": {
+        "acc": 1.0,
+        "pos_mean_prob": 0.7907451589902242,
+        "neg_mean_prob": 0.1978161334991455,
+        "distractor_exact_zero_frac": 0.9985260764757792,
+        "mean_distractor_gate": 0.0009590494980026657,
+        "ms": 39.29846671720346
+      },
+      "deadzone_no_key": {
+        "acc": 0.5,
+        "pos_mean_prob": 0.1978161334991455,
+        "neg_mean_prob": 0.1978161334991455,
+        "distractor_exact_zero_frac": 1.0,
+        "mean_distractor_gate": 0.0,
+        "ms": 41.03483306244016
+      },
+      "softmax_hopfield": {
+        "acc": 0.9333333770434061,
+        "pos_mean_prob": 0.6629766821861267,
+        "neg_mean_prob": 0.15417548020680746,
+        "distractor_exact_zero_frac": 0.0,
+        "mean_distractor_gate": 0.010161739774048328,
+        "ms": 38.16219993556539
+      },
+      "single_step_rag": {
+        "acc": 0.5194444755713145,
+        "pos_mean_prob": 0.3582528233528137,
+        "neg_mean_prob": 0.32958800594011944,
+        "distractor_exact_zero_frac": 0.9831916292508444,
+        "mean_distractor_gate": 0.016808390617370605,
+        "ms": 38.526633443931736
+      }
+    },
+    "S_1000": {
+      "convex_harm": {
+        "acc": 0.9055556058883667,
+        "pos_mean_prob": 0.7031410535176595,
+        "neg_mean_prob": 0.21555247902870178,
+        "distractor_exact_zero_frac": 0.9989931384722391,
+        "mean_distractor_gate": 0.0006825563517243912,
+        "ms": 40.5957999949654
+      },
+      "deadzone_no_key": {
+        "acc": 0.5,
+        "pos_mean_prob": 0.1978161334991455,
+        "neg_mean_prob": 0.1978161334991455,
+        "distractor_exact_zero_frac": 0.9999971588452657,
+        "mean_distractor_gate": 2.7889333675072217e-06,
+        "ms": 39.12293321142594
+      },
+      "softmax_hopfield": {
+        "acc": 0.4916666845480601,
+        "pos_mean_prob": 0.3882039089997609,
+        "neg_mean_prob": 0.041974239672223725,
+        "distractor_exact_zero_frac": 0.0,
+        "mean_distractor_gate": 0.0022404839595158896,
+        "ms": 36.13426676020026
+      },
+      "single_step_rag": {
+        "acc": 0.49722224473953247,
+        "pos_mean_prob": 0.3047739267349243,
+        "neg_mean_prob": 0.3092305064201355,
+        "distractor_exact_zero_frac": 0.9964858889579773,
+        "mean_distractor_gate": 0.0035140560939908028,
+        "ms": 38.09016663581133
+      }
+    }
+  },
+  "part_b_i5_and_compilation": {
+    "Convex_HARM_I5": {
+      "old_acc_before": 1.0,
+      "old_acc_after": 1.0,
+      "forgetting": 0.0,
+      "new_acc": 1.0,
+      "fp_rate": 0.0,
+      "modified_elems": 660.0,
+      "total_elems": 7260.0,
+      "write_ms": 1.6584667998055618
+    },
+    "Online_SGD_MLP": {
+      "old_acc_before": 1.0,
+      "old_acc_after": 0.32999999324480694,
+      "forgetting": 0.6700000067551931,
+      "new_acc": 0.46666667858759564,
+      "modified_elems": 30154.333333333332,
+      "total_elems": 33056.0,
+      "write_ms": 205.32126678153872
+    },
+    "Choi_Rule_Compilation": {
+      "hops_before": 4,
+      "hops_after": 1,
+      "max_operator_error": 0.0,
+      "seq_4hop_ms": 0.15757999382913113,
+      "compiled_1hop_ms": 0.03742600791156292,
+      "speedup": 4.210440883823095
+    }
+  }
+}

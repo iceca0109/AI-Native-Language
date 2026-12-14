@@ -1,0 +1,96 @@
+{
+  "device": "cuda",
+  "gpu_name": "NVIDIA GeForce RTX 4050 Laptop GPU",
+  "elapsed_sec": 196.57583620026708,
+  "part_a_tridirectional": {
+    "B-FECA-TRW (Ours)": {
+      "params": 38,
+      "fwd_acc": 0.9977679252624512,
+      "tollens_acc": 0.875,
+      "tollens_delta": 0.7454191820455,
+      "abduct_acc": 0.3333333333333333,
+      "occam_rate": 1.0,
+      "mask_entailed_acc": 0.6327433586120605,
+      "mask_post_mae": 0.27357356746991474,
+      "eval_ms": 701.1628332547843
+    },
+    "Uni-Sp-HTMA (R2)": {
+      "params": 24,
+      "fwd_acc": 0.9910714626312256,
+      "tollens_acc": 0.0,
+      "tollens_delta": 0.0,
+      "abduct_acc": 0.0,
+      "occam_rate": 0.0,
+      "mask_entailed_acc": 0.7433628439903259,
+      "mask_post_mae": 0.36614513397216797,
+      "eval_ms": 965.8400998450816
+    },
+    "Transformer (Fwd)": {
+      "params": 26177,
+      "fwd_acc": 1.0,
+      "tollens_acc": 0.0,
+      "tollens_delta": 0.00600043561671811,
+      "abduct_acc": 0.0,
+      "occam_rate": 0.0,
+      "mask_entailed_acc": 0.7182890574137369,
+      "mask_post_mae": 0.3648112912972768,
+      "eval_ms": 62.77696664134661
+    },
+    "Masked-Trans (Omni)": {
+      "params": 26177,
+      "fwd_acc": 0.9650298158327738,
+      "tollens_acc": 0.875,
+      "tollens_delta": 0.6951154147585233,
+      "abduct_acc": 0.8666666666666667,
+      "occam_rate": 1.0,
+      "mask_entailed_acc": 0.9941002726554871,
+      "mask_post_mae": 0.06953151524066925,
+      "eval_ms": 67.66973327224453
+    },
+    "DEQ-MLP (Fwd)": {
+      "params": 6637,
+      "fwd_acc": 0.9910714427630106,
+      "tollens_acc": 0.0,
+      "tollens_delta": -0.00804600385830175,
+      "abduct_acc": 0.022222222222222223,
+      "occam_rate": 1.0,
+      "mask_entailed_acc": 0.722713847955068,
+      "mask_post_mae": 0.2524904211362203,
+      "eval_ms": 93.31353334710002
+    }
+  },
+  "part_b_depth_extrapolation": {
+    "B-FECA-TRW (Ours)": {
+      "params": 2,
+      "D3_ID": 1.0,
+      "D6_OOD": 1.0,
+      "D10_OOD": 1.0,
+      "D10_BwdOnly": 1.0,
+      "D10_ms": 65.20199993004401
+    },
+    "Uni-Sp-HTMA (R2)": {
+      "params": 1,
+      "D3_ID": 0.7278645833333334,
+      "D6_OOD": 0.7552083333333334,
+      "D10_OOD": 0.7643229166666666,
+      "D10_BwdOnly": 0.4908854166666667,
+      "D10_ms": 20.841266649464767
+    },
+    "Graph-Transformer (3L)": {
+      "params": 59425,
+      "D3_ID": 0.8815104166666666,
+      "D6_OOD": 0.5559895833333334,
+      "D10_OOD": 0.51171875,
+      "D10_BwdOnly": 0.4947916666666667,
+      "D10_ms": 3.3812999414900937
+    },
+    "DEQ-GNN": {
+      "params": 3329,
+      "D3_ID": 1.0,
+      "D6_OOD": 0.4205729166666667,
+      "D10_OOD": 0.48046875,
+      "D10_BwdOnly": 0.5091145833333334,
+      "D10_ms": 10.821400055040916
+    }
+  }
+}
