@@ -2,6 +2,7 @@
 
 **English** | [繁體中文 (Traditional Chinese)](README.zh-TW.md)
 
+[![DOI](https://zenodo.org/badge/github/1496606109.svg)](https://doi.org/10.5281/zenodo.25294456)
 [![License: MIT (Code)](https://img.shields.io/badge/Code%20License-MIT-blue.svg)](LICENSE)
 [![License: CC BY 4.0 (Docs)](https://img.shields.io/badge/Docs%20License-CC--BY--4.0-lightgrey.svg)](LICENSE)
 [![Release](https://img.shields.io/badge/Version-v1.0.0-brightgreen.svg)](CITATION.cff)
@@ -10,7 +11,7 @@
 > **Research Design & Preliminary Results (`v1.0.0`)**  
 > Read the full self-contained English technical report:  
 > 📄 **[`docs/Triad-CTCA-v3-Research-Design-and-Preliminary-Results.md`](docs/Triad-CTCA-v3-Research-Design-and-Preliminary-Results.md)**  
-> *(Zenodo DOI archiving is enabled for `v1.0.0`; the minted Concept & Version DOI badges will be added once indexed.)*
+> 🔗 **Zenodo DOI**: [https://doi.org/10.5281/zenodo.25294456](https://doi.org/10.5281/zenodo.25294456)
 
 > **Core Research Question**  
 > *In what mathematical form should information exist—and what bidirectional neural architecture does it unlock—so that AI systems can learn, reason, store knowledge, and compute more efficiently?*
@@ -149,6 +150,7 @@ python experiments/exp16_calibration_i5_cudagraph.py
 - **Affiliation**: National Tsing Hua University, Hsinchu, Taiwan  
 - **ORCID**: [https://orcid.org/0009-0006-7049-3295](https://orcid.org/0009-0006-7049-3295)  
 - **Version**: `v1.0.0` (2026-12-16)  
+- **DOI**: [https://doi.org/10.5281/zenodo.25294456](https://doi.org/10.5281/zenodo.25294456)  
 - **License**: Code under [MIT License](LICENSE); technical reports and documentation under [CC-BY-4.0](LICENSE).
 
 ```bibtex
@@ -160,6 +162,7 @@ python experiments/exp16_calibration_i5_cudagraph.py
   year        = {2026},
   month       = dec,
   version     = {1.0.0},
+  doi         = {10.5281/zenodo.25294456},
   url         = {https://github.com/iceca0109/AI-Native-Language}
 }
 ```

@@ -4,6 +4,7 @@
 **Affiliation:** National Tsing Hua University, Hsinchu, Taiwan  
 **ORCID:** [https://orcid.org/0009-0006-7049-3295](https://orcid.org/0009-0006-7049-3295)  
 **Version:** `v1.0.0` (December 16, 2026)  
+**DOI:** [https://doi.org/10.5281/zenodo.25294456](https://doi.org/10.5281/zenodo.25294456)  
 **Repository:** [https://github.com/iceca0109/AI-Native-Language](https://github.com/iceca0109/AI-Native-Language)  
 **License:** Code under MIT License; Document under CC-BY-4.0
 

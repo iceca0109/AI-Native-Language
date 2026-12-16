@@ -2,6 +2,7 @@
 
 [English](README.md) | **繁體中文 (Traditional Chinese)**
 
+[![DOI](https://zenodo.org/badge/github/1496606109.svg)](https://doi.org/10.5281/zenodo.25294456)
 [![License: MIT (Code)](https://img.shields.io/badge/Code%20License-MIT-blue.svg)](LICENSE)
 [![License: CC BY 4.0 (Docs)](https://img.shields.io/badge/Docs%20License-CC--BY--4.0-lightgrey.svg)](LICENSE)
 [![Release](https://img.shields.io/badge/Version-v1.0.0-brightgreen.svg)](CITATION.cff)
@@ -10,7 +11,7 @@
 > **公開研究設計與初步成果報告（`v1.0.0`）**  
 > 閱讀完整可獨立閱讀的英文技術報告：  
 > 📄 **[`docs/Triad-CTCA-v3-Research-Design-and-Preliminary-Results.md`](docs/Triad-CTCA-v3-Research-Design-and-Preliminary-Results.md)**  
-> *（本版本已啟用 Zenodo DOI 封存；DOI 核發後將同步補上官方 Concept / Version DOI 徽章。）*
+> 🔗 **Zenodo DOI**：[https://doi.org/10.5281/zenodo.25294456](https://doi.org/10.5281/zenodo.25294456)
 
 > **核心研究問題**  
 > *資訊應該以什麼樣的數學形式存在——並藉此解鎖什麼樣的雙向神經架構——才能讓 AI 系統更有效率地學習、推理、儲存知識及進行計算？*
@@ -83,6 +84,7 @@
 - **所屬機構**：National Tsing Hua University, Hsinchu, Taiwan（國立清華大學）  
 - **ORCID**：[https://orcid.org/0009-0006-7049-3295](https://orcid.org/0009-0006-7049-3295)  
 - **版本**：`v1.0.0`（2026-12-16）  
+- **DOI**：[https://doi.org/10.5281/zenodo.25294456](https://doi.org/10.5281/zenodo.25294456)  
 - **授權**：程式碼採用 [MIT License](LICENSE)；技術報告與文件採用 [CC-BY-4.0](LICENSE)。
 
 ```bibtex
@@ -94,6 +96,7 @@
   year        = {2026},
   month       = dec,
   version     = {1.0.0},
+  doi         = {10.5281/zenodo.25294456},
   url         = {https://github.com/iceca0109/AI-Native-Language}
 }
 ```
