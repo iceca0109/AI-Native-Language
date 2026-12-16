@@ -1,0 +1,1793 @@
+{
+  "device": "NVIDIA GeForce RTX 4050 Laptop GPU",
+  "seeds": [
+    42,
+    123,
+    777
+  ],
+  "regime_1_clean_ood_T12": {
+    "Full BPTT": {
+      "best_acc": {
+        "mean": 0.319,
+        "std": 0.0861
+      },
+      "final_acc": {
+        "mean": 0.319,
+        "std": 0.0861
+      },
+      "sec_per_ep": 5.17,
+      "vram_mb": 198.6,
+      "cos_hist": {
+        "ep1": 1.0,
+        "ep3": 1.0,
+        "ep6": 1.0
+      },
+      "nan_any": false,
+      "seeds": [
+        {
+          "seed": 42,
+          "final_acc": 0.4405,
+          "best_acc": 0.4405,
+          "sec_per_ep": 5.19,
+          "vram_mb": 197.5,
+          "nan_hit": false,
+          "cos_hist": {
+            "ep1": 1.0,
+            "ep3": 1.0,
+            "ep6": 1.0
+          },
+          "loss_end": 0.4486
+        },
+        {
+          "seed": 123,
+          "final_acc": 0.2516,
+          "best_acc": 0.2516,
+          "sec_per_ep": 5.17,
+          "vram_mb": 199.6,
+          "nan_hit": false,
+          "cos_hist": {},
+          "loss_end": 0.8147
+        },
+        {
+          "seed": 777,
+          "final_acc": 0.265,
+          "best_acc": 0.265,
+          "sec_per_ep": 5.15,
+          "vram_mb": 198.6,
+          "nan_hit": false,
+          "cos_hist": {},
+          "loss_end": 0.8676
+        }
+      ]
+    },
+    "CUDA-Graph + GMRES-IFT(K=8)": {
+      "best_acc": {
+        "mean": 0.3526,
+        "std": 0.064
+      },
+      "final_acc": {
+        "mean": 0.3526,
+        "std": 0.064
+      },
+      "sec_per_ep": 3.03,
+      "vram_mb": 249.3,
+      "cos_hist": {
+        "ep1": 1.0,
+        "ep3": 0.9999,
+        "ep6": 0.7758
+      },
+      "nan_any": false,
+      "seeds": [
+        {
+          "seed": 42,
+          "final_acc": 0.4227,
+          "best_acc": 0.4227,
+          "sec_per_ep": 3.0,
+          "vram_mb": 243.5,
+          "nan_hit": false,
+          "cos_hist": {
+            "ep1": 1.0,
+            "ep3": 0.9999,
+            "ep6": 0.7758
+          },
+          "loss_end": 0.4487
+        },
+        {
+          "seed": 123,
+          "final_acc": 0.3672,
+          "best_acc": 0.3672,
+          "sec_per_ep": 3.01,
+          "vram_mb": 231.9,
+          "nan_hit": false,
+          "cos_hist": {},
+          "loss_end": 0.6433
+        },
+        {
+          "seed": 777,
+          "final_acc": 0.268,
+          "best_acc": 0.268,
+          "sec_per_ep": 3.09,
+          "vram_mb": 272.5,
+          "nan_hit": false,
+          "cos_hist": {},
+          "loss_end": 0.9235
+        }
+      ]
+    },
+    "CUDA-Graph + Neumann-IFT(K=16)": {
+      "best_acc": {
+        "mean": 0.2862,
+        "std": 0.082
+      },
+      "final_acc": {
+        "mean": 0.2842,
+        "std": 0.0831
+      },
+      "sec_per_ep": 4.46,
+      "vram_mb": 382.0,
+      "cos_hist": {
+        "ep1": 1.0,
+        "ep3": 0.7745,
+        "ep6": 0.9993
+      },
+      "nan_any": false,
+      "seeds": [
+        {
+          "seed": 42,
+          "final_acc": 0.4009,
+          "best_acc": 0.4009,
+          "sec_per_ep": 4.42,
+          "vram_mb": 389.7,
+          "nan_hit": false,
+          "cos_hist": {
+            "ep1": 1.0,
+            "ep3": 0.7745,
+            "ep6": 0.9993
+          },
+          "loss_end": 0.5267
+        },
+        {
+          "seed": 123,
+          "final_acc": 0.2142,
+          "best_acc": 0.2142,
+          "sec_per_ep": 4.47,
+          "vram_mb": 378.1,
+          "nan_hit": false,
+          "cos_hist": {},
+          "loss_end": 1.1448
+        },
+        {
+          "seed": 777,
+          "final_acc": 0.2375,
+          "best_acc": 0.2435,
+          "sec_per_ep": 4.5,
+          "vram_mb": 378.2,
+          "nan_hit": false,
+          "cos_hist": {},
+          "loss_end": 1.104
+        }
+      ]
+    },
+    "RR-IFT Safe (p=0.12)": {
+      "best_acc": {
+        "mean": 0.2778,
+        "std": 0.0385
+      },
+      "final_acc": {
+        "mean": 0.2741,
+        "std": 0.0414
+      },
+      "sec_per_ep": 3.07,
+      "vram_mb": 401.0,
+      "cos_hist": {
+        "ep1": 0.9988,
+        "ep3": 0.3554,
+        "ep6": 0.9932
+      },
+      "nan_any": false,
+      "seeds": [
+        {
+          "seed": 42,
+          "final_acc": 0.3295,
+          "best_acc": 0.3306,
+          "sec_per_ep": 3.12,
+          "vram_mb": 446.6,
+          "nan_hit": false,
+          "cos_hist": {
+            "ep1": 0.9988,
+            "ep3": 0.3554,
+            "ep6": 0.9932
+          },
+          "loss_end": 0.807
+        },
+        {
+          "seed": 123,
+          "final_acc": 0.2299,
+          "best_acc": 0.24,
+          "sec_per_ep": 3.16,
+          "vram_mb": 378.1,
+          "nan_hit": false,
+          "cos_hist": {},
+          "loss_end": 0.9414
+        },
+        {
+          "seed": 777,
+          "final_acc": 0.2629,
+          "best_acc": 0.2629,
+          "sec_per_ep": 2.92,
+          "vram_mb": 378.2,
+          "nan_hit": false,
+          "cos_hist": {},
+          "loss_end": 0.987
+        }
+      ]
+    },
+    "Warm-ModHybrid (\u00b10.05)": {
+      "best_acc": {
+        "mean": 0.2433,
+        "std": 0.0367
+      },
+      "final_acc": {
+        "mean": 0.2119,
+        "std": 0.0435
+      },
+      "sec_per_ep": 1.64,
+      "vram_mb": 404.0,
+      "cos_hist": {
+        "ep1": 0.1804,
+        "ep3": 0.2675,
+        "ep6": -0.1121
+      },
+      "nan_any": false,
+      "seeds": [
+        {
+          "seed": 42,
+          "final_acc": 0.2728,
+          "best_acc": 0.2728,
+          "sec_per_ep": 1.58,
+          "vram_mb": 449.7,
+          "nan_hit": false,
+          "cos_hist": {
+            "ep1": 0.1804,
+            "ep3": 0.2675,
+            "ep6": -0.1121
+          },
+          "loss_end": 2.3205
+        },
+        {
+          "seed": 123,
+          "final_acc": 0.1745,
+          "best_acc": 0.2654,
+          "sec_per_ep": 1.62,
+          "vram_mb": 381.2,
+          "nan_hit": false,
+          "cos_hist": {},
+          "loss_end": 2.6842
+        },
+        {
+          "seed": 777,
+          "final_acc": 0.1883,
+          "best_acc": 0.1916,
+          "sec_per_ep": 1.71,
+          "vram_mb": 381.2,
+          "nan_hit": false,
+          "cos_hist": {},
+          "loss_end": 2.5012
+        }
+      ]
+    },
+    "Asym-Warm-ModHybrid (+0.04/-0.06)": {
+      "best_acc": {
+        "mean": 0.25,
+        "std": 0.0456
+      },
+      "final_acc": {
+        "mean": 0.2433,
+        "std": 0.0476
+      },
+      "sec_per_ep": 1.64,
+      "vram_mb": 404.0,
+      "cos_hist": {
+        "ep1": 0.1828,
+        "ep3": 0.063,
+        "ep6": -0.1565
+      },
+      "nan_any": false,
+      "seeds": [
+        {
+          "seed": 42,
+          "final_acc": 0.2658,
+          "best_acc": 0.2716,
+          "sec_per_ep": 1.67,
+          "vram_mb": 449.7,
+          "nan_hit": false,
+          "cos_hist": {
+            "ep1": 0.1828,
+            "ep3": 0.063,
+            "ep6": -0.1565
+          },
+          "loss_end": 2.3671
+        },
+        {
+          "seed": 123,
+          "final_acc": 0.287,
+          "best_acc": 0.2917,
+          "sec_per_ep": 1.64,
+          "vram_mb": 381.2,
+          "nan_hit": false,
+          "cos_hist": {},
+          "loss_end": 2.6113
+        },
+        {
+          "seed": 777,
+          "final_acc": 0.1771,
+          "best_acc": 0.1866,
+          "sec_per_ep": 1.62,
+          "vram_mb": 381.2,
+          "nan_hit": false,
+          "cos_hist": {},
+          "loss_end": 2.6585
+        }
+      ]
+    },
+    "Asym-CFE-TRAME (-0.06, 2-ph)": {
+      "best_acc": {
+        "mean": 0.1274,
+        "std": 0.0206
+      },
+      "final_acc": {
+        "mean": 0.1138,
+        "std": 0.0309
+      },
+      "sec_per_ep": 1.43,
+      "vram_mb": 404.0,
+      "cos_hist": {
+        "ep1": -0.0726,
+        "ep3": 0.0433,
+        "ep6": 0.0302
+      },
+      "nan_any": false,
+      "seeds": [
+        {
+          "seed": 42,
+          "final_acc": 0.1542,
+          "best_acc": 0.1562,
+          "sec_per_ep": 1.43,
+          "vram_mb": 449.7,
+          "nan_hit": false,
+          "cos_hist": {
+            "ep1": -0.0726,
+            "ep3": 0.0433,
+            "ep6": 0.0302
+          },
+          "loss_end": 4.453
+        },
+        {
+          "seed": 123,
+          "final_acc": 0.108,
+          "best_acc": 0.1167,
+          "sec_per_ep": 1.42,
+          "vram_mb": 381.2,
+          "nan_hit": false,
+          "cos_hist": {},
+          "loss_end": 3.2261
+        },
+        {
+          "seed": 777,
+          "final_acc": 0.0792,
+          "best_acc": 0.1094,
+          "sec_per_ep": 1.44,
+          "vram_mb": 381.2,
+          "nan_hit": false,
+          "cos_hist": {},
+          "loss_end": 3.6502
+        }
+      ]
+    },
+    "Schur-ModHybrid (scaled m=1)": {
+      "best_acc": {
+        "mean": 0.23,
+        "std": 0.0428
+      },
+      "final_acc": {
+        "mean": 0.2097,
+        "std": 0.0385
+      },
+      "sec_per_ep": 1.87,
+      "vram_mb": 404.0,
+      "cos_hist": {
+        "ep1": 0.1493,
+        "ep3": 0.2433,
+        "ep6": 0.033
+      },
+      "nan_any": false,
+      "seeds": [
+        {
+          "seed": 42,
+          "final_acc": 0.26,
+          "best_acc": 0.26,
+          "sec_per_ep": 1.84,
+          "vram_mb": 449.7,
+          "nan_hit": false,
+          "cos_hist": {
+            "ep1": 0.1493,
+            "ep3": 0.2433,
+            "ep6": 0.033
+          },
+          "loss_end": 2.4335
+        },
+        {
+          "seed": 123,
+          "final_acc": 0.2027,
+          "best_acc": 0.2604,
+          "sec_per_ep": 1.93,
+          "vram_mb": 381.2,
+          "nan_hit": false,
+          "cos_hist": {},
+          "loss_end": 2.6371
+        },
+        {
+          "seed": 777,
+          "final_acc": 0.1664,
+          "best_acc": 0.1695,
+          "sec_per_ep": 1.85,
+          "vram_mb": 381.2,
+          "nan_hit": false,
+          "cos_hist": {},
+          "loss_end": 2.9193
+        }
+      ]
+    },
+    "DualProp-Triad (6-step)": {
+      "best_acc": {
+        "mean": 0.2492,
+        "std": 0.0427
+      },
+      "final_acc": {
+        "mean": 0.2382,
+        "std": 0.046
+      },
+      "sec_per_ep": 1.69,
+      "vram_mb": 404.0,
+      "cos_hist": {
+        "ep1": 0.1803,
+        "ep3": 0.1941,
+        "ep6": -0.0655
+      },
+      "nan_any": false,
+      "seeds": [
+        {
+          "seed": 42,
+          "final_acc": 0.2781,
+          "best_acc": 0.2847,
+          "sec_per_ep": 1.72,
+          "vram_mb": 449.7,
+          "nan_hit": false,
+          "cos_hist": {
+            "ep1": 0.1803,
+            "ep3": 0.1941,
+            "ep6": -0.0655
+          },
+          "loss_end": 2.2547
+        },
+        {
+          "seed": 123,
+          "final_acc": 0.2628,
+          "best_acc": 0.2738,
+          "sec_per_ep": 1.64,
+          "vram_mb": 381.2,
+          "nan_hit": false,
+          "cos_hist": {},
+          "loss_end": 2.6941
+        },
+        {
+          "seed": 777,
+          "final_acc": 0.1738,
+          "best_acc": 0.1891,
+          "sec_per_ep": 1.7,
+          "vram_mb": 381.2,
+          "nan_hit": false,
+          "cos_hist": {},
+          "loss_end": 2.4496
+        }
+      ]
+    },
+    "muPC-Triad (local 1/sqrtT)": {
+      "best_acc": {
+        "mean": 0.2426,
+        "std": 0.0358
+      },
+      "final_acc": {
+        "mean": 0.2322,
+        "std": 0.0329
+      },
+      "sec_per_ep": 0.97,
+      "vram_mb": 401.0,
+      "cos_hist": {
+        "ep1": 0.3941,
+        "ep3": 0.3788,
+        "ep6": 0.2548
+      },
+      "nan_any": false,
+      "seeds": [
+        {
+          "seed": 42,
+          "final_acc": 0.2777,
+          "best_acc": 0.2883,
+          "sec_per_ep": 0.97,
+          "vram_mb": 446.6,
+          "nan_hit": false,
+          "cos_hist": {
+            "ep1": 0.3941,
+            "ep3": 0.3788,
+            "ep6": 0.2548
+          },
+          "loss_end": 2.6077
+        },
+        {
+          "seed": 123,
+          "final_acc": 0.2181,
+          "best_acc": 0.2388,
+          "sec_per_ep": 0.96,
+          "vram_mb": 378.1,
+          "nan_hit": false,
+          "cos_hist": {},
+          "loss_end": 2.8598
+        },
+        {
+          "seed": 777,
+          "final_acc": 0.2008,
+          "best_acc": 0.2008,
+          "sec_per_ep": 0.98,
+          "vram_mb": 378.2,
+          "nan_hit": false,
+          "cos_hist": {},
+          "loss_end": 2.5348
+        }
+      ]
+    }
+  },
+  "regime_2_noisy15_T20": {
+    "Full BPTT": {
+      "best_acc": {
+        "mean": 0.375,
+        "std": 0.0286
+      },
+      "final_acc": {
+        "mean": 0.3683,
+        "std": 0.0301
+      },
+      "sec_per_ep": 7.18,
+      "vram_mb": 1047.1,
+      "cos_hist": {
+        "ep1": 1.0,
+        "ep3": 1.0,
+        "ep6": 1.0
+      },
+      "nan_any": false,
+      "seeds": [
+        {
+          "seed": 42,
+          "final_acc": 0.355,
+          "best_acc": 0.375,
+          "sec_per_ep": 7.16,
+          "vram_mb": 1072.9,
+          "nan_hit": false,
+          "cos_hist": {
+            "ep1": 1.0,
+            "ep3": 1.0,
+            "ep6": 1.0
+          },
+          "loss_end": 2.1595
+        },
+        {
+          "seed": 123,
+          "final_acc": 0.41,
+          "best_acc": 0.41,
+          "sec_per_ep": 7.21,
+          "vram_mb": 1043.5,
+          "nan_hit": false,
+          "cos_hist": {},
+          "loss_end": 2.121
+        },
+        {
+          "seed": 777,
+          "final_acc": 0.34,
+          "best_acc": 0.34,
+          "sec_per_ep": 7.18,
+          "vram_mb": 1025.0,
+          "nan_hit": false,
+          "cos_hist": {},
+          "loss_end": 2.2093
+        }
+      ]
+    },
+    "CUDA-Graph + GMRES-IFT(K=8)": {
+      "best_acc": {
+        "mean": 0.3767,
+        "std": 0.0429
+      },
+      "final_acc": {
+        "mean": 0.3733,
+        "std": 0.0433
+      },
+      "sec_per_ep": 2.84,
+      "vram_mb": 504.7,
+      "cos_hist": {
+        "ep1": 1.0,
+        "ep3": 0.9417,
+        "ep6": 0.9917
+      },
+      "nan_any": false,
+      "seeds": [
+        {
+          "seed": 42,
+          "final_acc": 0.365,
+          "best_acc": 0.375,
+          "sec_per_ep": 2.88,
+          "vram_mb": 764.3,
+          "nan_hit": false,
+          "cos_hist": {
+            "ep1": 1.0,
+            "ep3": 0.9417,
+            "ep6": 0.9917
+          },
+          "loss_end": 2.1511
+        },
+        {
+          "seed": 123,
+          "final_acc": 0.43,
+          "best_acc": 0.43,
+          "sec_per_ep": 2.83,
+          "vram_mb": 375.8,
+          "nan_hit": false,
+          "cos_hist": {},
+          "loss_end": 2.1681
+        },
+        {
+          "seed": 777,
+          "final_acc": 0.325,
+          "best_acc": 0.325,
+          "sec_per_ep": 2.81,
+          "vram_mb": 374.0,
+          "nan_hit": false,
+          "cos_hist": {},
+          "loss_end": 2.2152
+        }
+      ]
+    },
+    "CUDA-Graph + Neumann-IFT(K=16)": {
+      "best_acc": {
+        "mean": 0.3733,
+        "std": 0.0429
+      },
+      "final_acc": {
+        "mean": 0.37,
+        "std": 0.0449
+      },
+      "sec_per_ep": 4.03,
+      "vram_mb": 497.9,
+      "cos_hist": {
+        "ep1": 1.0,
+        "ep3": 0.9815,
+        "ep6": 0.9289
+      },
+      "nan_any": false,
+      "seeds": [
+        {
+          "seed": 42,
+          "final_acc": 0.37,
+          "best_acc": 0.375,
+          "sec_per_ep": 4.0,
+          "vram_mb": 764.3,
+          "nan_hit": false,
+          "cos_hist": {
+            "ep1": 1.0,
+            "ep3": 0.9815,
+            "ep6": 0.9289
+          },
+          "loss_end": 2.2737
+        },
+        {
+          "seed": 123,
+          "final_acc": 0.425,
+          "best_acc": 0.425,
+          "sec_per_ep": 4.01,
+          "vram_mb": 364.7,
+          "nan_hit": false,
+          "cos_hist": {},
+          "loss_end": 2.2321
+        },
+        {
+          "seed": 777,
+          "final_acc": 0.315,
+          "best_acc": 0.32,
+          "sec_per_ep": 4.08,
+          "vram_mb": 364.7,
+          "nan_hit": false,
+          "cos_hist": {},
+          "loss_end": 2.2698
+        }
+      ]
+    },
+    "RR-IFT Safe (p=0.12)": {
+      "best_acc": {
+        "mean": 0.3783,
+        "std": 0.047
+      },
+      "final_acc": {
+        "mean": 0.3717,
+        "std": 0.0409
+      },
+      "sec_per_ep": 2.99,
+      "vram_mb": 498.8,
+      "cos_hist": {
+        "ep1": 0.9875,
+        "ep3": 0.9988,
+        "ep6": 0.9991
+      },
+      "nan_any": false,
+      "seeds": [
+        {
+          "seed": 42,
+          "final_acc": 0.375,
+          "best_acc": 0.38,
+          "sec_per_ep": 3.24,
+          "vram_mb": 763.3,
+          "nan_hit": false,
+          "cos_hist": {
+            "ep1": 0.9875,
+            "ep3": 0.9988,
+            "ep6": 0.9991
+          },
+          "loss_end": 2.1152
+        },
+        {
+          "seed": 123,
+          "final_acc": 0.42,
+          "best_acc": 0.435,
+          "sec_per_ep": 2.89,
+          "vram_mb": 365.6,
+          "nan_hit": false,
+          "cos_hist": {},
+          "loss_end": 2.1745
+        },
+        {
+          "seed": 777,
+          "final_acc": 0.32,
+          "best_acc": 0.32,
+          "sec_per_ep": 2.84,
+          "vram_mb": 367.5,
+          "nan_hit": false,
+          "cos_hist": {},
+          "loss_end": 2.174
+        }
+      ]
+    },
+    "Warm-ModHybrid (\u00b10.05)": {
+      "best_acc": {
+        "mean": 0.3383,
+        "std": 0.0397
+      },
+      "final_acc": {
+        "mean": 0.3233,
+        "std": 0.0409
+      },
+      "sec_per_ep": 1.74,
+      "vram_mb": 521.8,
+      "cos_hist": {
+        "ep1": 0.2346,
+        "ep3": 0.0783,
+        "ep6": 0.1009
+      },
+      "nan_any": false,
+      "seeds": [
+        {
+          "seed": 42,
+          "final_acc": 0.305,
+          "best_acc": 0.35,
+          "sec_per_ep": 1.78,
+          "vram_mb": 771.6,
+          "nan_hit": false,
+          "cos_hist": {
+            "ep1": 0.2346,
+            "ep3": 0.0783,
+            "ep6": 0.1009
+          },
+          "loss_end": 2.8646
+        },
+        {
+          "seed": 123,
+          "final_acc": 0.38,
+          "best_acc": 0.38,
+          "sec_per_ep": 1.74,
+          "vram_mb": 397.1,
+          "nan_hit": false,
+          "cos_hist": {},
+          "loss_end": 2.9586
+        },
+        {
+          "seed": 777,
+          "final_acc": 0.285,
+          "best_acc": 0.285,
+          "sec_per_ep": 1.71,
+          "vram_mb": 396.8,
+          "nan_hit": false,
+          "cos_hist": {},
+          "loss_end": 3.1741
+        }
+      ]
+    },
+    "Asym-Warm-ModHybrid (+0.04/-0.06)": {
+      "best_acc": {
+        "mean": 0.36,
+        "std": 0.0294
+      },
+      "final_acc": {
+        "mean": 0.3417,
+        "std": 0.0417
+      },
+      "sec_per_ep": 1.73,
+      "vram_mb": 521.8,
+      "cos_hist": {
+        "ep1": 0.1903,
+        "ep3": 0.0303,
+        "ep6": -0.0145
+      },
+      "nan_any": false,
+      "seeds": [
+        {
+          "seed": 42,
+          "final_acc": 0.305,
+          "best_acc": 0.35,
+          "sec_per_ep": 1.77,
+          "vram_mb": 771.6,
+          "nan_hit": false,
+          "cos_hist": {
+            "ep1": 0.1903,
+            "ep3": 0.0303,
+            "ep6": -0.0145
+          },
+          "loss_end": 2.8925
+        },
+        {
+          "seed": 123,
+          "final_acc": 0.4,
+          "best_acc": 0.4,
+          "sec_per_ep": 1.7,
+          "vram_mb": 397.1,
+          "nan_hit": false,
+          "cos_hist": {},
+          "loss_end": 2.9241
+        },
+        {
+          "seed": 777,
+          "final_acc": 0.32,
+          "best_acc": 0.33,
+          "sec_per_ep": 1.73,
+          "vram_mb": 396.8,
+          "nan_hit": false,
+          "cos_hist": {},
+          "loss_end": 3.1861
+        }
+      ]
+    },
+    "Asym-CFE-TRAME (-0.06, 2-ph)": {
+      "best_acc": {
+        "mean": 0.3467,
+        "std": 0.0694
+      },
+      "final_acc": {
+        "mean": 0.345,
+        "std": 0.0715
+      },
+      "sec_per_ep": 1.57,
+      "vram_mb": 520.3,
+      "cos_hist": {
+        "ep1": 0.1242,
+        "ep3": 0.174,
+        "ep6": 0.0016
+      },
+      "nan_any": false,
+      "seeds": [
+        {
+          "seed": 42,
+          "final_acc": 0.35,
+          "best_acc": 0.35,
+          "sec_per_ep": 1.55,
+          "vram_mb": 771.6,
+          "nan_hit": false,
+          "cos_hist": {
+            "ep1": 0.1242,
+            "ep3": 0.174,
+            "ep6": 0.0016
+          },
+          "loss_end": 3.021
+        },
+        {
+          "seed": 123,
+          "final_acc": 0.43,
+          "best_acc": 0.43,
+          "sec_per_ep": 1.57,
+          "vram_mb": 395.4,
+          "nan_hit": false,
+          "cos_hist": {},
+          "loss_end": 3.0249
+        },
+        {
+          "seed": 777,
+          "final_acc": 0.255,
+          "best_acc": 0.26,
+          "sec_per_ep": 1.6,
+          "vram_mb": 394.0,
+          "nan_hit": false,
+          "cos_hist": {},
+          "loss_end": 3.0389
+        }
+      ]
+    },
+    "Schur-ModHybrid (scaled m=1)": {
+      "best_acc": {
+        "mean": 0.35,
+        "std": 0.0268
+      },
+      "final_acc": {
+        "mean": 0.325,
+        "std": 0.0283
+      },
+      "sec_per_ep": 2.03,
+      "vram_mb": 521.8,
+      "cos_hist": {
+        "ep1": 0.1881,
+        "ep3": -0.4487,
+        "ep6": 0.1065
+      },
+      "nan_any": false,
+      "seeds": [
+        {
+          "seed": 42,
+          "final_acc": 0.305,
+          "best_acc": 0.355,
+          "sec_per_ep": 2.03,
+          "vram_mb": 771.6,
+          "nan_hit": false,
+          "cos_hist": {
+            "ep1": 0.1881,
+            "ep3": -0.4487,
+            "ep6": 0.1065
+          },
+          "loss_end": 2.8357
+        },
+        {
+          "seed": 123,
+          "final_acc": 0.365,
+          "best_acc": 0.38,
+          "sec_per_ep": 2.07,
+          "vram_mb": 397.1,
+          "nan_hit": false,
+          "cos_hist": {},
+          "loss_end": 2.9991
+        },
+        {
+          "seed": 777,
+          "final_acc": 0.305,
+          "best_acc": 0.315,
+          "sec_per_ep": 1.98,
+          "vram_mb": 396.8,
+          "nan_hit": false,
+          "cos_hist": {},
+          "loss_end": 3.4651
+        }
+      ]
+    },
+    "DualProp-Triad (6-step)": {
+      "best_acc": {
+        "mean": 0.35,
+        "std": 0.0471
+      },
+      "final_acc": {
+        "mean": 0.33,
+        "std": 0.0534
+      },
+      "sec_per_ep": 1.71,
+      "vram_mb": 521.8,
+      "cos_hist": {
+        "ep1": 0.2357,
+        "ep3": -0.0235,
+        "ep6": -0.0172
+      },
+      "nan_any": false,
+      "seeds": [
+        {
+          "seed": 42,
+          "final_acc": 0.3,
+          "best_acc": 0.355,
+          "sec_per_ep": 1.75,
+          "vram_mb": 771.6,
+          "nan_hit": false,
+          "cos_hist": {
+            "ep1": 0.2357,
+            "ep3": -0.0235,
+            "ep6": -0.0172
+          },
+          "loss_end": 2.8549
+        },
+        {
+          "seed": 123,
+          "final_acc": 0.405,
+          "best_acc": 0.405,
+          "sec_per_ep": 1.7,
+          "vram_mb": 397.1,
+          "nan_hit": false,
+          "cos_hist": {},
+          "loss_end": 2.962
+        },
+        {
+          "seed": 777,
+          "final_acc": 0.285,
+          "best_acc": 0.29,
+          "sec_per_ep": 1.67,
+          "vram_mb": 396.8,
+          "nan_hit": false,
+          "cos_hist": {},
+          "loss_end": 3.137
+        }
+      ]
+    },
+    "muPC-Triad (local 1/sqrtT)": {
+      "best_acc": {
+        "mean": 0.39,
+        "std": 0.0495
+      },
+      "final_acc": {
+        "mean": 0.3733,
+        "std": 0.0357
+      },
+      "sec_per_ep": 1.11,
+      "vram_mb": 497.9,
+      "cos_hist": {
+        "ep1": 0.377,
+        "ep3": 0.1758,
+        "ep6": 0.8115
+      },
+      "nan_any": false,
+      "seeds": [
+        {
+          "seed": 42,
+          "final_acc": 0.385,
+          "best_acc": 0.4,
+          "sec_per_ep": 1.16,
+          "vram_mb": 764.3,
+          "nan_hit": false,
+          "cos_hist": {
+            "ep1": 0.377,
+            "ep3": 0.1758,
+            "ep6": 0.8115
+          },
+          "loss_end": 2.8849
+        },
+        {
+          "seed": 123,
+          "final_acc": 0.41,
+          "best_acc": 0.445,
+          "sec_per_ep": 1.09,
+          "vram_mb": 364.7,
+          "nan_hit": false,
+          "cos_hist": {},
+          "loss_end": 2.9694
+        },
+        {
+          "seed": 777,
+          "final_acc": 0.325,
+          "best_acc": 0.325,
+          "sec_per_ep": 1.09,
+          "vram_mb": 364.7,
+          "nan_hit": false,
+          "cos_hist": {},
+          "loss_end": 2.8554
+        }
+      ]
+    }
+  },
+  "regime_3_noisy30_T20": {
+    "Full BPTT": {
+      "best_acc": {
+        "mean": 0.3383,
+        "std": 0.0225
+      },
+      "final_acc": {
+        "mean": 0.315,
+        "std": 0.0495
+      },
+      "sec_per_ep": 7.16,
+      "vram_mb": 1057.8,
+      "cos_hist": {
+        "ep1": 1.0,
+        "ep3": 1.0,
+        "ep6": 1.0
+      },
+      "nan_any": false,
+      "seeds": [
+        {
+          "seed": 42,
+          "final_acc": 0.25,
+          "best_acc": 0.32,
+          "sec_per_ep": 7.13,
+          "vram_mb": 1071.1,
+          "nan_hit": false,
+          "cos_hist": {
+            "ep1": 1.0,
+            "ep3": 1.0,
+            "ep6": 1.0
+          },
+          "loss_end": 2.3074
+        },
+        {
+          "seed": 123,
+          "final_acc": 0.325,
+          "best_acc": 0.325,
+          "sec_per_ep": 7.0,
+          "vram_mb": 1046.3,
+          "nan_hit": false,
+          "cos_hist": {},
+          "loss_end": 2.1786
+        },
+        {
+          "seed": 777,
+          "final_acc": 0.37,
+          "best_acc": 0.37,
+          "sec_per_ep": 7.36,
+          "vram_mb": 1056.0,
+          "nan_hit": false,
+          "cos_hist": {},
+          "loss_end": 2.2488
+        }
+      ]
+    },
+    "CUDA-Graph + GMRES-IFT(K=8)": {
+      "best_acc": {
+        "mean": 0.3467,
+        "std": 0.0143
+      },
+      "final_acc": {
+        "mean": 0.3417,
+        "std": 0.0184
+      },
+      "sec_per_ep": 2.91,
+      "vram_mb": 509.3,
+      "cos_hist": {
+        "ep1": 0.9997,
+        "ep3": 1.0,
+        "ep6": 0.9111
+      },
+      "nan_any": false,
+      "seeds": [
+        {
+          "seed": 42,
+          "final_acc": 0.34,
+          "best_acc": 0.345,
+          "sec_per_ep": 2.88,
+          "vram_mb": 775.6,
+          "nan_hit": false,
+          "cos_hist": {
+            "ep1": 0.9997,
+            "ep3": 1.0,
+            "ep6": 0.9111
+          },
+          "loss_end": 2.3085
+        },
+        {
+          "seed": 123,
+          "final_acc": 0.32,
+          "best_acc": 0.33,
+          "sec_per_ep": 2.93,
+          "vram_mb": 375.9,
+          "nan_hit": false,
+          "cos_hist": {},
+          "loss_end": 2.1482
+        },
+        {
+          "seed": 777,
+          "final_acc": 0.365,
+          "best_acc": 0.365,
+          "sec_per_ep": 2.92,
+          "vram_mb": 376.5,
+          "nan_hit": false,
+          "cos_hist": {},
+          "loss_end": 2.2618
+        }
+      ]
+    },
+    "CUDA-Graph + Neumann-IFT(K=16)": {
+      "best_acc": {
+        "mean": 0.325,
+        "std": 0.0294
+      },
+      "final_acc": {
+        "mean": 0.3017,
+        "std": 0.0471
+      },
+      "sec_per_ep": 3.95,
+      "vram_mb": 502.0,
+      "cos_hist": {
+        "ep1": 0.9997,
+        "ep3": 1.0,
+        "ep6": 0.9997
+      },
+      "nan_any": false,
+      "seeds": [
+        {
+          "seed": 42,
+          "final_acc": 0.235,
+          "best_acc": 0.285,
+          "sec_per_ep": 4.06,
+          "vram_mb": 775.6,
+          "nan_hit": false,
+          "cos_hist": {
+            "ep1": 0.9997,
+            "ep3": 1.0,
+            "ep6": 0.9997
+          },
+          "loss_end": 2.3124
+        },
+        {
+          "seed": 123,
+          "final_acc": 0.335,
+          "best_acc": 0.335,
+          "sec_per_ep": 3.93,
+          "vram_mb": 364.7,
+          "nan_hit": false,
+          "cos_hist": {},
+          "loss_end": 2.193
+        },
+        {
+          "seed": 777,
+          "final_acc": 0.335,
+          "best_acc": 0.355,
+          "sec_per_ep": 3.87,
+          "vram_mb": 365.6,
+          "nan_hit": false,
+          "cos_hist": {},
+          "loss_end": 2.2956
+        }
+      ]
+    },
+    "RR-IFT Safe (p=0.12)": {
+      "best_acc": {
+        "mean": 0.3517,
+        "std": 0.0205
+      },
+      "final_acc": {
+        "mean": 0.35,
+        "std": 0.0227
+      },
+      "sec_per_ep": 2.98,
+      "vram_mb": 501.3,
+      "cos_hist": {
+        "ep1": 0.9975,
+        "ep3": 0.9937,
+        "ep6": 0.9875
+      },
+      "nan_any": false,
+      "seeds": [
+        {
+          "seed": 42,
+          "final_acc": 0.355,
+          "best_acc": 0.355,
+          "sec_per_ep": 3.06,
+          "vram_mb": 774.6,
+          "nan_hit": false,
+          "cos_hist": {
+            "ep1": 0.9975,
+            "ep3": 0.9937,
+            "ep6": 0.9875
+          },
+          "loss_end": 2.2216
+        },
+        {
+          "seed": 123,
+          "final_acc": 0.32,
+          "best_acc": 0.325,
+          "sec_per_ep": 3.01,
+          "vram_mb": 364.7,
+          "nan_hit": false,
+          "cos_hist": {},
+          "loss_end": 2.2501
+        },
+        {
+          "seed": 777,
+          "final_acc": 0.375,
+          "best_acc": 0.375,
+          "sec_per_ep": 2.87,
+          "vram_mb": 364.7,
+          "nan_hit": false,
+          "cos_hist": {},
+          "loss_end": 2.2432
+        }
+      ]
+    },
+    "Warm-ModHybrid (\u00b10.05)": {
+      "best_acc": {
+        "mean": 0.3133,
+        "std": 0.0249
+      },
+      "final_acc": {
+        "mean": 0.29,
+        "std": 0.0426
+      },
+      "sec_per_ep": 1.77,
+      "vram_mb": 527.2,
+      "cos_hist": {
+        "ep1": 0.0205,
+        "ep3": -0.0092,
+        "ep6": -0.055
+      },
+      "nan_any": false,
+      "seeds": [
+        {
+          "seed": 42,
+          "final_acc": 0.315,
+          "best_acc": 0.32,
+          "sec_per_ep": 1.79,
+          "vram_mb": 783.3,
+          "nan_hit": false,
+          "cos_hist": {
+            "ep1": 0.0205,
+            "ep3": -0.0092,
+            "ep6": -0.055
+          },
+          "loss_end": 3.109
+        },
+        {
+          "seed": 123,
+          "final_acc": 0.325,
+          "best_acc": 0.34,
+          "sec_per_ep": 1.77,
+          "vram_mb": 398.3,
+          "nan_hit": false,
+          "cos_hist": {},
+          "loss_end": 3.2081
+        },
+        {
+          "seed": 777,
+          "final_acc": 0.23,
+          "best_acc": 0.28,
+          "sec_per_ep": 1.75,
+          "vram_mb": 400.0,
+          "nan_hit": false,
+          "cos_hist": {},
+          "loss_end": 3.2514
+        }
+      ]
+    },
+    "Asym-Warm-ModHybrid (+0.04/-0.06)": {
+      "best_acc": {
+        "mean": 0.315,
+        "std": 0.0294
+      },
+      "final_acc": {
+        "mean": 0.2917,
+        "std": 0.0312
+      },
+      "sec_per_ep": 1.71,
+      "vram_mb": 527.2,
+      "cos_hist": {
+        "ep1": 0.0206,
+        "ep3": -0.028,
+        "ep6": -0.0901
+      },
+      "nan_any": false,
+      "seeds": [
+        {
+          "seed": 42,
+          "final_acc": 0.325,
+          "best_acc": 0.325,
+          "sec_per_ep": 1.73,
+          "vram_mb": 783.3,
+          "nan_hit": false,
+          "cos_hist": {
+            "ep1": 0.0206,
+            "ep3": -0.028,
+            "ep6": -0.0901
+          },
+          "loss_end": 3.142
+        },
+        {
+          "seed": 123,
+          "final_acc": 0.3,
+          "best_acc": 0.345,
+          "sec_per_ep": 1.67,
+          "vram_mb": 398.3,
+          "nan_hit": false,
+          "cos_hist": {},
+          "loss_end": 3.0865
+        },
+        {
+          "seed": 777,
+          "final_acc": 0.25,
+          "best_acc": 0.275,
+          "sec_per_ep": 1.73,
+          "vram_mb": 400.0,
+          "nan_hit": false,
+          "cos_hist": {},
+          "loss_end": 3.2112
+        }
+      ]
+    },
+    "Asym-CFE-TRAME (-0.06, 2-ph)": {
+      "best_acc": {
+        "mean": 0.2867,
+        "std": 0.0401
+      },
+      "final_acc": {
+        "mean": 0.265,
+        "std": 0.0374
+      },
+      "sec_per_ep": 1.62,
+      "vram_mb": 525.1,
+      "cos_hist": {
+        "ep1": 0.0812,
+        "ep3": 0.1143,
+        "ep6": 0.0001
+      },
+      "nan_any": false,
+      "seeds": [
+        {
+          "seed": 42,
+          "final_acc": 0.255,
+          "best_acc": 0.315,
+          "sec_per_ep": 1.65,
+          "vram_mb": 783.3,
+          "nan_hit": false,
+          "cos_hist": {
+            "ep1": 0.0812,
+            "ep3": 0.1143,
+            "ep6": 0.0001
+          },
+          "loss_end": 2.9829
+        },
+        {
+          "seed": 123,
+          "final_acc": 0.315,
+          "best_acc": 0.315,
+          "sec_per_ep": 1.63,
+          "vram_mb": 394.6,
+          "nan_hit": false,
+          "cos_hist": {},
+          "loss_end": 3.0503
+        },
+        {
+          "seed": 777,
+          "final_acc": 0.225,
+          "best_acc": 0.23,
+          "sec_per_ep": 1.57,
+          "vram_mb": 397.5,
+          "nan_hit": false,
+          "cos_hist": {},
+          "loss_end": 3.0753
+        }
+      ]
+    },
+    "Schur-ModHybrid (scaled m=1)": {
+      "best_acc": {
+        "mean": 0.3217,
+        "std": 0.0272
+      },
+      "final_acc": {
+        "mean": 0.31,
+        "std": 0.0432
+      },
+      "sec_per_ep": 1.9,
+      "vram_mb": 527.2,
+      "cos_hist": {
+        "ep1": 0.0205,
+        "ep3": -0.0437,
+        "ep6": 0.0342
+      },
+      "nan_any": false,
+      "seeds": [
+        {
+          "seed": 42,
+          "final_acc": 0.33,
+          "best_acc": 0.33,
+          "sec_per_ep": 1.96,
+          "vram_mb": 783.3,
+          "nan_hit": false,
+          "cos_hist": {
+            "ep1": 0.0205,
+            "ep3": -0.0437,
+            "ep6": 0.0342
+          },
+          "loss_end": 3.3005
+        },
+        {
+          "seed": 123,
+          "final_acc": 0.35,
+          "best_acc": 0.35,
+          "sec_per_ep": 1.91,
+          "vram_mb": 398.3,
+          "nan_hit": false,
+          "cos_hist": {},
+          "loss_end": 3.0104
+        },
+        {
+          "seed": 777,
+          "final_acc": 0.25,
+          "best_acc": 0.285,
+          "sec_per_ep": 1.84,
+          "vram_mb": 400.0,
+          "nan_hit": false,
+          "cos_hist": {},
+          "loss_end": 3.4036
+        }
+      ]
+    },
+    "DualProp-Triad (6-step)": {
+      "best_acc": {
+        "mean": 0.315,
+        "std": 0.0308
+      },
+      "final_acc": {
+        "mean": 0.2917,
+        "std": 0.0332
+      },
+      "sec_per_ep": 1.7,
+      "vram_mb": 527.2,
+      "cos_hist": {
+        "ep1": 0.0011,
+        "ep3": 0.0819,
+        "ep6": 0.1365
+      },
+      "nan_any": false,
+      "seeds": [
+        {
+          "seed": 42,
+          "final_acc": 0.32,
+          "best_acc": 0.32,
+          "sec_per_ep": 1.7,
+          "vram_mb": 783.3,
+          "nan_hit": false,
+          "cos_hist": {
+            "ep1": 0.0011,
+            "ep3": 0.0819,
+            "ep6": 0.1365
+          },
+          "loss_end": 3.12
+        },
+        {
+          "seed": 123,
+          "final_acc": 0.31,
+          "best_acc": 0.35,
+          "sec_per_ep": 1.7,
+          "vram_mb": 398.3,
+          "nan_hit": false,
+          "cos_hist": {},
+          "loss_end": 3.2147
+        },
+        {
+          "seed": 777,
+          "final_acc": 0.245,
+          "best_acc": 0.275,
+          "sec_per_ep": 1.71,
+          "vram_mb": 400.0,
+          "nan_hit": false,
+          "cos_hist": {},
+          "loss_end": 3.278
+        }
+      ]
+    },
+    "muPC-Triad (local 1/sqrtT)": {
+      "best_acc": {
+        "mean": 0.3317,
+        "std": 0.034
+      },
+      "final_acc": {
+        "mean": 0.325,
+        "std": 0.0294
+      },
+      "sec_per_ep": 1.08,
+      "vram_mb": 501.7,
+      "cos_hist": {
+        "ep1": 0.9421,
+        "ep3": 0.6457,
+        "ep6": 0.6437
+      },
+      "nan_any": false,
+      "seeds": [
+        {
+          "seed": 42,
+          "final_acc": 0.335,
+          "best_acc": 0.345,
+          "sec_per_ep": 1.13,
+          "vram_mb": 775.6,
+          "nan_hit": false,
+          "cos_hist": {
+            "ep1": 0.9421,
+            "ep3": 0.6457,
+            "ep6": 0.6437
+          },
+          "loss_end": 2.9099
+        },
+        {
+          "seed": 123,
+          "final_acc": 0.355,
+          "best_acc": 0.365,
+          "sec_per_ep": 1.05,
+          "vram_mb": 364.7,
+          "nan_hit": false,
+          "cos_hist": {},
+          "loss_end": 2.9019
+        },
+        {
+          "seed": 777,
+          "final_acc": 0.285,
+          "best_acc": 0.285,
+          "sec_per_ep": 1.06,
+          "vram_mb": 364.7,
+          "nan_hit": false,
+          "cos_hist": {},
+          "loss_end": 2.9093
+        }
+      ]
+    }
+  },
+  "regime_4_ultradeep_T50": {
+    "Full BPTT": {
+      "best_acc": {
+        "mean": 0.36,
+        "std": 0.0
+      },
+      "final_acc": {
+        "mean": 0.35,
+        "std": 0.0
+      },
+      "sec_per_ep": 18.44,
+      "vram_mb": 2256.4,
+      "cos_hist": {},
+      "nan_any": false,
+      "seeds": [
+        {
+          "seed": 42,
+          "final_acc": 0.35,
+          "best_acc": 0.36,
+          "sec_per_ep": 18.44,
+          "vram_mb": 2256.4,
+          "nan_hit": false,
+          "cos_hist": {},
+          "loss_end": 2.3399
+        }
+      ]
+    },
+    "CUDA-Graph + GMRES-IFT(K=8)": {
+      "best_acc": {
+        "mean": 0.37,
+        "std": 0.0
+      },
+      "final_acc": {
+        "mean": 0.345,
+        "std": 0.0
+      },
+      "sec_per_ep": 3.73,
+      "vram_mb": 378.4,
+      "cos_hist": {},
+      "nan_any": false,
+      "seeds": [
+        {
+          "seed": 42,
+          "final_acc": 0.345,
+          "best_acc": 0.37,
+          "sec_per_ep": 3.73,
+          "vram_mb": 378.4,
+          "nan_hit": false,
+          "cos_hist": {},
+          "loss_end": 2.3336
+        }
+      ]
+    },
+    "CUDA-Graph + Neumann-IFT(K=16)": {
+      "best_acc": {
+        "mean": 0.36,
+        "std": 0.0
+      },
+      "final_acc": {
+        "mean": 0.36,
+        "std": 0.0
+      },
+      "sec_per_ep": 4.67,
+      "vram_mb": 367.4,
+      "cos_hist": {},
+      "nan_any": false,
+      "seeds": [
+        {
+          "seed": 42,
+          "final_acc": 0.36,
+          "best_acc": 0.36,
+          "sec_per_ep": 4.67,
+          "vram_mb": 367.4,
+          "nan_hit": false,
+          "cos_hist": {},
+          "loss_end": 2.3692
+        }
+      ]
+    },
+    "Warm-ModHybrid (\u00b10.05)": {
+      "best_acc": {
+        "mean": 0.355,
+        "std": 0.0
+      },
+      "final_acc": {
+        "mean": 0.28,
+        "std": 0.0
+      },
+      "sec_per_ep": 3.02,
+      "vram_mb": 401.2,
+      "cos_hist": {},
+      "nan_any": false,
+      "seeds": [
+        {
+          "seed": 42,
+          "final_acc": 0.28,
+          "best_acc": 0.355,
+          "sec_per_ep": 3.02,
+          "vram_mb": 401.2,
+          "nan_hit": false,
+          "cos_hist": {},
+          "loss_end": 2.9577
+        }
+      ]
+    },
+    "Asym-CFE-TRAME (-0.06, 2-ph)": {
+      "best_acc": {
+        "mean": 0.385,
+        "std": 0.0
+      },
+      "final_acc": {
+        "mean": 0.385,
+        "std": 0.0
+      },
+      "sec_per_ep": 2.84,
+      "vram_mb": 397.7,
+      "cos_hist": {},
+      "nan_any": false,
+      "seeds": [
+        {
+          "seed": 42,
+          "final_acc": 0.385,
+          "best_acc": 0.385,
+          "sec_per_ep": 2.84,
+          "vram_mb": 397.7,
+          "nan_hit": false,
+          "cos_hist": {},
+          "loss_end": 2.884
+        }
+      ]
+    },
+    "muPC-Triad (local 1/sqrtT)": {
+      "best_acc": {
+        "mean": 0.405,
+        "std": 0.0
+      },
+      "final_acc": {
+        "mean": 0.39,
+        "std": 0.0
+      },
+      "sec_per_ep": 1.81,
+      "vram_mb": 365.6,
+      "cos_hist": {},
+      "nan_any": false,
+      "seeds": [
+        {
+          "seed": 42,
+          "final_acc": 0.39,
+          "best_acc": 0.405,
+          "sec_per_ep": 1.81,
+          "vram_mb": 365.6,
+          "nan_hit": false,
+          "cos_hist": {},
+          "loss_end": 2.8797
+        }
+      ]
+    }
+  },
+  "total_wall_s": 2071.0
+}

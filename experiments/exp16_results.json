@@ -1,0 +1,265 @@
+{
+  "device": "NVIDIA GeForce RTX 4050 Laptop GPU",
+  "seeds": [
+    42,
+    123,
+    777
+  ],
+  "part_a_piecewise_markov_calibration": {
+    "ood_ece_raw": {
+      "mean": 0.2399,
+      "std": 0.0213
+    },
+    "ood_ece_scalar_T0": {
+      "mean": 0.2589,
+      "std": 0.0263
+    },
+    "ood_ece_piecewise_markov": {
+      "mean": 0.2395,
+      "std": 0.0254
+    },
+    "unk_auroc_invariant": {
+      "mean": 0.9646,
+      "std": 0.0038
+    },
+    "contra_auroc_invariant": {
+      "mean": 0.9962,
+      "std": 0.0022
+    },
+    "max_acc_invariance_diff": 0.0,
+    "seeds": [
+      {
+        "seed": 42,
+        "val_clean_acc": 0.9564,
+        "val_pert_acc": 0.8771,
+        "cal_params": {
+          "T0": 0.6331,
+          "gamma_pert": 0.9454,
+          "k_val_bar": 2.48,
+          "z_val_bar": 8.038
+        },
+        "ood_ece_raw": 0.257,
+        "ood_ece_scalar_T0": 0.2903,
+        "ood_ece_piecewise_markov": 0.2702,
+        "acc_invariance_max_diff": 0.0,
+        "unk_auroc_invariant": 0.9698,
+        "contra_auroc_invariant": 0.9932,
+        "by_k": {
+          "k=4": {
+            "acc_raw": 0.8263,
+            "acc_cal": 0.8263,
+            "ece_raw": 0.1291,
+            "ece_scalar_T0": 0.1474,
+            "ece_piecewise_markov": 0.1402
+          },
+          "k=6": {
+            "acc_raw": 0.6168,
+            "acc_cal": 0.6168,
+            "ece_raw": 0.2943,
+            "ece_scalar_T0": 0.3356,
+            "ece_piecewise_markov": 0.3229
+          },
+          "k=8": {
+            "acc_raw": 0.6,
+            "acc_cal": 0.6,
+            "ece_raw": 0.3616,
+            "ece_scalar_T0": 0.3766,
+            "ece_piecewise_markov": 0.3645
+          },
+          "k=10": {
+            "acc_raw": 0.5042,
+            "acc_cal": 0.5042,
+            "ece_raw": 0.3607,
+            "ece_scalar_T0": 0.4029,
+            "ece_piecewise_markov": 0.3584
+          }
+        }
+      },
+      {
+        "seed": 123,
+        "val_clean_acc": 0.9891,
+        "val_pert_acc": 0.889,
+        "cal_params": {
+          "T0": 0.8821,
+          "gamma_pert": 0.9509,
+          "k_val_bar": 2.48,
+          "z_val_bar": 8.699
+        },
+        "ood_ece_raw": 0.2528,
+        "ood_ece_scalar_T0": 0.2605,
+        "ood_ece_piecewise_markov": 0.2403,
+        "acc_invariance_max_diff": 0.0,
+        "unk_auroc_invariant": 0.9633,
+        "contra_auroc_invariant": 0.9971,
+        "by_k": {
+          "k=4": {
+            "acc_raw": 0.7947,
+            "acc_cal": 0.7947,
+            "ece_raw": 0.149,
+            "ece_scalar_T0": 0.1514,
+            "ece_piecewise_markov": 0.1498
+          },
+          "k=6": {
+            "acc_raw": 0.6822,
+            "acc_cal": 0.6822,
+            "ece_raw": 0.2829,
+            "ece_scalar_T0": 0.2884,
+            "ece_piecewise_markov": 0.278
+          },
+          "k=8": {
+            "acc_raw": 0.62,
+            "acc_cal": 0.62,
+            "ece_raw": 0.312,
+            "ece_scalar_T0": 0.3182,
+            "ece_piecewise_markov": 0.2938
+          },
+          "k=10": {
+            "acc_raw": 0.521,
+            "acc_cal": 0.521,
+            "ece_raw": 0.3519,
+            "ece_scalar_T0": 0.3607,
+            "ece_piecewise_markov": 0.3225
+          }
+        }
+      },
+      {
+        "seed": 777,
+        "val_clean_acc": 0.9901,
+        "val_pert_acc": 0.8781,
+        "cal_params": {
+          "T0": 0.777,
+          "gamma_pert": 0.9459,
+          "k_val_bar": 2.48,
+          "z_val_bar": 8.068
+        },
+        "ood_ece_raw": 0.2099,
+        "ood_ece_scalar_T0": 0.226,
+        "ood_ece_piecewise_markov": 0.208,
+        "acc_invariance_max_diff": 0.0,
+        "unk_auroc_invariant": 0.9608,
+        "contra_auroc_invariant": 0.9983,
+        "by_k": {
+          "k=4": {
+            "acc_raw": 0.8316,
+            "acc_cal": 0.8316,
+            "ece_raw": 0.1499,
+            "ece_scalar_T0": 0.1581,
+            "ece_piecewise_markov": 0.1498
+          },
+          "k=6": {
+            "acc_raw": 0.7009,
+            "acc_cal": 0.7009,
+            "ece_raw": 0.2319,
+            "ece_scalar_T0": 0.2498,
+            "ece_piecewise_markov": 0.2345
+          },
+          "k=8": {
+            "acc_raw": 0.6667,
+            "acc_cal": 0.6667,
+            "ece_raw": 0.2637,
+            "ece_scalar_T0": 0.2915,
+            "ece_piecewise_markov": 0.2596
+          },
+          "k=10": {
+            "acc_raw": 0.6555,
+            "acc_cal": 0.6555,
+            "ece_raw": 0.2675,
+            "ece_scalar_T0": 0.2832,
+            "ece_piecewise_markov": 0.2446
+          }
+        }
+      }
+    ]
+  },
+  "part_b_ce_r6_8_i5_64rules": {
+    "v3 MLP_key(128) + SIGReg (CE-8 Fixed)": {
+      "d_k": 128,
+      "r_old_subspace": 22,
+      "key_eff_rank": 13.48,
+      "old_acc_before": 0.8299,
+      "write_64_ms": 2461.7,
+      "checkpoints": {
+        "8": {
+          "old_flips": 0,
+          "old_n": 288,
+          "min_sin_theta": 0.1426,
+          "mean_sin_theta": 0.22,
+          "nonzero_orth_rules": 8
+        },
+        "24": {
+          "old_flips": 0,
+          "old_n": 288,
+          "min_sin_theta": 0.1426,
+          "mean_sin_theta": 0.2099,
+          "nonzero_orth_rules": 24
+        },
+        "48": {
+          "old_flips": 0,
+          "old_n": 288,
+          "min_sin_theta": 0.0762,
+          "mean_sin_theta": 0.1694,
+          "nonzero_orth_rules": 48
+        },
+        "64": {
+          "old_flips": 0,
+          "old_n": 288,
+          "min_sin_theta": 0.0524,
+          "mean_sin_theta": 0.1468,
+          "nonzero_orth_rules": 64
+        }
+      }
+    },
+    "v2 Linear W_key(48->128) w/o SIGReg (v2)": {
+      "d_k": 128,
+      "r_old_subspace": 22,
+      "key_eff_rank": 28.16,
+      "old_acc_before": 0.6667,
+      "write_64_ms": 2460.0,
+      "checkpoints": {
+        "8": {
+          "old_flips": 0,
+          "old_n": 288,
+          "min_sin_theta": 0.3896,
+          "mean_sin_theta": 0.5216,
+          "nonzero_orth_rules": 8
+        },
+        "24": {
+          "old_flips": 0,
+          "old_n": 288,
+          "min_sin_theta": 0.069,
+          "mean_sin_theta": 0.361,
+          "nonzero_orth_rules": 24
+        },
+        "48": {
+          "old_flips": 0,
+          "old_n": 288,
+          "min_sin_theta": 0.0,
+          "mean_sin_theta": 0.1839,
+          "nonzero_orth_rules": 25
+        },
+        "64": {
+          "old_flips": 0,
+          "old_n": 288,
+          "min_sin_theta": 0.0,
+          "mean_sin_theta": 0.1379,
+          "nonzero_orth_rules": 25
+        }
+      }
+    }
+  },
+  "part_c_cudagraph_v3": {
+    "B64_T12": {
+      "eager_ms": 127.86,
+      "cudagraph_ms": 19.96,
+      "speedup_x": 6.41,
+      "max_abs_diff": 2.62e-06
+    },
+    "B64_T32": {
+      "eager_ms": 353.32,
+      "cudagraph_ms": 36.92,
+      "speedup_x": 9.57,
+      "max_abs_diff": 4.41e-06
+    }
+  },
+  "total_wall_s": 3223.6
+}

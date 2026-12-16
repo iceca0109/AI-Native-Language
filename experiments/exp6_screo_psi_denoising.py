@@ -1,6 +1,6 @@
 """Exp-6: Stratified S-CREO + Tri-Stable Plateau Purification Psi_eta,
 Non-Asymptotic Davis-Kahan sqrt(k) Denoising, BBP Phase Transition, VSA Resonator Baseline,
-CE-R2-4 Non-Associativity, and Axiom I5 Local Update Scaling (T-R2-3 & Critique §4.3, §4.5).
+CE-4 Non-Associativity, and Axiom I5 Local Update Scaling (Theorem-3 & Critique §4.3, §4.5).
 """
 
 import json
@@ -252,8 +252,8 @@ def run_part_b_davis_kahan_and_bbp():
 
 
 def run_part_c_ce_r2_4_and_i5_locality():
-    """Verify CE-R2-4 (B_max=1 moment-merge non-associativity) & Axiom I5 O(1) vs O(n^2) local update."""
-    # CE-R2-4: equal-weight branches {-1}, {+1}, {+1}
+    """Verify CE-4 (B_max=1 moment-merge non-associativity) & Axiom I5 O(1) vs O(n^2) local update."""
+    # CE-4: equal-weight branches {-1}, {+1}, {+1}
     def moment_merge(m1, v1, m2, v2):
         m = 0.5 * (m1 + m2)
         v = 0.5 * (v1 + (m1 - m) ** 2) + 0.5 * (v2 + (m2 - m) ** 2)

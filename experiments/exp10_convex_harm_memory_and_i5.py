@@ -1,5 +1,5 @@
 """Exp-10: Convex-HARM Active Knowledge Memory Field, Multi-Hop Awakening & Axiom I5 Local Write-Back
-(Aligned with Thm-B2: CE-R3-5 CH-OM Saturation, CE-R3-6 Deadzone vs Dual-Gap Key Resonance,
+(Aligned with Thm-B2: CE-5 CH-OM Saturation, CE-6 Deadzone vs Dual-Gap Key Resonance,
  S=1000 Distractor Immunity, Zero-Forgetting I5 Local Write-Back & Choi Link-Product Rule Compilation)
 
 Part A (Multi-Hop Resonant Awakening under S in {50, 200, 1000} Distractor Rules, 3 seeds):
@@ -7,11 +7,11 @@ Part A (Multi-Hop Resonant Awakening under S in {50, 200, 1000} Distractor Rules
   - Only 4 rules form the active 4-hop chain (v0 => v1 => v2 => v3 => v4); the remaining S-4 rules
     are real distractor rules (including noisy/irrelevant clauses sharing overlapping symbols).
   - Compare:
-      1. Convex-HARM (Ours, Dual-Gap Key Resonance satisfying CE-R3-6 fix): iterative multi-hop awakening
-      2. Convex-HARM (Deadzone Ablation, no key resonance r_m=0): directly demonstrates CE-R3-6 lock-up!
+      1. Convex-HARM (Ours, Dual-Gap Key Resonance satisfying CE-6 fix): iterative multi-hop awakening
+      2. Convex-HARM (Deadzone Ablation, no key resonance r_m=0): directly demonstrates CE-6 lock-up!
       3. Softmax-Hopfield Memory: demonstrates S=1000 softmax dilution
       4. Single-Step RAG (Top-K Dense KV): can fetch hop-1 rule from query, fails on hidden hops 2-4!
-      5. Pure CH-OM (No High-Dim Key, d_c=4): demonstrates CE-R3-5 convex-hull saturation!
+      5. Pure CH-OM (No High-Dim Key, d_c=4): demonstrates CE-5 convex-hull saturation!
 
 Part B (Test-Time Axiom I5 Local Write-Back, Zero Catastrophic Forgetting & Choi Rule Compilation):
   - Task: Retain accuracy on 100 existing rules while absorbing 10 brand-new unseen rules at test time.
@@ -165,8 +165,8 @@ def run_convex_harm_inference(
     tau: float = 0.20,
 ):
     """Run multi-hop memory-coupled B-FECA-TRW relaxation under 4 memory routing modes:
-      - 'convex_harm': Dual-Gap Key Resonance Box-Sparsemax (CE-R3-6 fixed: irrelevant -> exact 0, active -> 1)
-      - 'deadzone_no_key': Violation-only Box-Sparsemax without key resonance (reproduces CE-R3-6 lock-up!)
+      - 'convex_harm': Dual-Gap Key Resonance Box-Sparsemax (CE-6 fixed: irrelevant -> exact 0, active -> 1)
+      - 'deadzone_no_key': Violation-only Box-Sparsemax without key resonance (reproduces CE-6 lock-up!)
       - 'softmax_hopfield': Softmax attention over S rules (reproduces S=1000 dilution)
       - 'single_step_rag': Single-step Top-4 retrieval using only initial state (fails on hidden hops 2-4!)
     """
@@ -215,7 +215,7 @@ def run_convex_harm_inference(
         if mode == "convex_harm":
             a_gate = torch.clamp((lam_base * viol + r_m - theta_thr) / tau_mem, 0.0, 1.0)
         elif mode == "deadzone_no_key":
-            # Ablation WITHOUT key resonance (r_m = 0, oracle context mask so ONLY CE-R3-6 deadzone acts!):
+            # Ablation WITHOUT key resonance (r_m = 0, oracle context mask so ONLY CE-6 deadzone acts!):
             # Using theta_dead = 5.2 (> 0.25*8=2.0) to block unknown distractors -> locks viol at 5.2/8.0 = 0.65!
             sim_ctx = torch.matmul(ctx_vec, keys_pre.T)
             ctx_mask = (sim_ctx > 0.45).float()

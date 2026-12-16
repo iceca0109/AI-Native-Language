@@ -3,7 +3,7 @@ PH-MON / TR-AME Breakthrough on S-CTCA Dual Bottlenecks
 (Aligned with Thm-B2 & Thm-B3)
 
 Part A (Non-BPTT Learning Showdown on B-FECA-TRW, RTX 4050 CUDA):
-  1. Gradient Fidelity & Dual-Scale Law Check (CE-R3-7):
+  1. Gradient Fidelity & Dual-Scale Law Check (CE-7):
      Compare O-EP (beta = 0.05*tau vs violated beta = 5*tau) and K-step Phantom-IFT (K=3)
      against exact full-unroll BPTT gradients on B-FECA-TRW (cosine similarity & relative error).
   2. O(1) vs O(T) RTX 4050 Peak VRAM & Wall-Clock Scaling (batch=2048, C=256 clauses, T in {10, 25, 50, 100}):
@@ -373,7 +373,7 @@ def run_part_b1_phmon_and_cycliclock():
     # Note: we test BOTH regimes honestly:
     #   Regime 1 (Pure Long-Window Endpoint L=64 ONLY, zero short-window supervision!):
     #     - Single-Stage BPTT (S-CTCA failure)
-    #     - Single-Stage Cayley (CE-R3-7 failure)
+    #     - Single-Stage Cayley (CE-7 failure)
     #     - PH-MON Multi-Phase Cayley Filter Bank (K=24 parallel antisymmetric phases + Sparsemax energy competition!)
     #   Regime 2 (Multi-Scale Dyadic Supervision m=1,2,4,8,16,32,64):
     #     - Multi-Scale Bidirectional Midpoint Alignment (converges each scale cleanly before doubling!)

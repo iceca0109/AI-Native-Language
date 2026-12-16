@@ -1,0 +1,37 @@
+{
+  "title": "Triad-CTCA v3: An AI-Native Computational Language and Bidirectional Cognitive Architecture — Research Design and Preliminary Results",
+  "description": "Research design, formal mathematical specification, reproducible PyTorch implementation, and preliminary multi-seed empirical results for Triad-CTCA v3: an AI-native computational language and bidirectional triadic free-energy cognitive architecture with active zero-forgetting rule memory, defeasible open-world reasoning, dual-layer POVM epistemic readout, and O(1)-VRAM deep recurrent learning.",
+  "upload_type": "publication",
+  "publication_type": "report",
+  "version": "1.0.0",
+  "publication_date": "2026-12-16",
+  "creators": [
+    {
+      "name": "Wu, Yu-Hao",
+      "affiliation": "National Tsing Hua University, Hsinchu, Taiwan",
+      "orcid": "0009-0006-7049-3295"
+    }
+  ],
+  "license": "mit",
+  "access_right": "open",
+  "language": "eng",
+  "keywords": [
+    "AI-native computational language",
+    "Triad-CTCA",
+    "bidirectional neural architecture",
+    "convex free energy",
+    "tree-reweighted message passing",
+    "defeasible reasoning",
+    "active knowledge memory",
+    "zero-forgetting continual learning",
+    "O(1) VRAM implicit differentiation",
+    "JEPA"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/iceca0109/AI-Native-Language",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}

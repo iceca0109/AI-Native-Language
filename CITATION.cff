@@ -1,0 +1,39 @@
+cff-version: 1.2.0
+message: "If you use Triad-CTCA v3, its AI-native computational language primitives, or the benchmark code in your research, please cite this work."
+title: "Triad-CTCA v3: An AI-Native Computational Language and Bidirectional Cognitive Architecture — Research Design and Preliminary Results"
+version: "1.0.0"
+date-released: "2026-12-16"
+type: software
+authors:
+  - family-names: "Wu"
+    given-names: "Yu-Hao"
+    affiliation: "National Tsing Hua University, Hsinchu, Taiwan"
+    orcid: "https://orcid.org/0009-0006-7049-3295"
+repository-code: "https://github.com/iceca0109/AI-Native-Language"
+url: "https://github.com/iceca0109/AI-Native-Language"
+license: "MIT"
+keywords:
+  - "AI-native computational language"
+  - "bidirectional neural architecture"
+  - "convex free-energy reasoning"
+  - "tree-reweighted belief propagation"
+  - "defeasible reasoning"
+  - "active knowledge memory"
+  - "zero-forgetting continual learning"
+  - "implicit differentiation"
+  - "predictive coding"
+  - "JEPA"
+abstract: >-
+  We introduce Triad-CTCA v3, a unified AI-native computational language and
+  bidirectional cognitive architecture that couples a Port-Hamiltonian recurrent
+  neural core (PH-RNN), a conditionally calibrated Tree-Reweighted mathematical
+  reasoning engine (Q-TRW / Defeasible Hyper-Q-TRW), and an active sparse
+  knowledge memory (Convex-HARM) under a single block-strictly-convex triadic
+  free energy, read out via a non-destructive dual-layer POVM observer and
+  trained in O(1) depth memory via 1-Step GMRES-IFT, RR-IFT, and local
+  predictive coding (muPC-Triad). We document the full mathematical design,
+  reproducible PyTorch GPU implementation, and preliminary multi-seed empirical
+  results across CLUTRR, ProofWriter-OWA, BoardgameQA, UMLS, Kinship,
+  strict full-14,541-entity FB15k-237, and WN18RR against 2023-2026 baselines
+  including StepJEPA, JEPA-Reasoner, Inside-JEPA, ULTRA, A*Net, AdaProp,
+  Looped Transformer, Recurrent-Depth, and EBT.

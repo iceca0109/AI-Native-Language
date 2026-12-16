@@ -1,10 +1,10 @@
-"""Exp-4: Off-Diagonal Coherence Separation (T-R2-1 & Critique §4.4).
+"""Exp-4: Off-Diagonal Coherence Separation (Theorem-1 & Critique §4.4).
 
 Two-sided honest empirical benchmark on RTX 4050 GPU (PyTorch):
   Part A: Pure discrete T_10 finite-state tracking (permutations + resets), L=1024 extrapolation.
           Tests our honest concession that Column-Stochastic RNN matches/beats HOC on fixed-basis T_d.
   Part B: CyclicLock_q (prime q in {5, 11, 23}) + Continuous SO(2) irrational angle reset-filtering.
-          Tests Theorem T-R2-1: Column-Stochastic exhibits a sharp failure transition for D < q,
+          Tests Theorem Theorem-1: Column-Stochastic exhibits a sharp failure transition for D < q,
           HOC diagonal ablation collapses, while full HOC (d=2) achieves zero-false-positive L=1024 extrapolation.
 """
 

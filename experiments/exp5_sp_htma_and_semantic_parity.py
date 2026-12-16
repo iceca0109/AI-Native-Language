@@ -1,8 +1,8 @@
 """Exp-5: Sp-HTMA Counterexample Verification, Dense Multi-Path Horn Stress Test,
-and Strict Same-Semantics Learning Comparison (T-R2-2, Critique §4.1, §4.2, Directions A/B).
+and Strict Same-Semantics Learning Comparison (Theorem-2, Critique §4.1, §4.2, Directions A/B).
 
 Runs on RTX 4050 GPU (PyTorch 2.12+cu126).
-  Part A1: Exact PyTorch autograd verification of CE-R2-1, CE-R2-2, CE-R2-3a, CE-R2-3b.
+  Part A1: Exact PyTorch autograd verification of CE-1, CE-2, CE-3a, CE-3b.
   Part A2: Dense Horn-SAT + Negative 3-OR (strictly beyond STMA Maj) with dense 0-clique,
            decoy rules, and 10% label noise (n=24): Sp-HTMA (annealed) vs ST-Softmin HTMA vs
            Log-Mean-Exp HTMA vs Linear Soft-BF vs Clamped Soft-FW (2-SAT pairwise ceiling).
@@ -130,12 +130,12 @@ class STSoftmin2(torch.autograd.Function):
 
 
 # =============================================================================
-# Part A1: Exact Counterexample Verification (CE-R2-1, CE-R2-2, CE-R2-3a/b)
+# Part A1: Exact Counterexample Verification (CE-1, CE-2, CE-3a/b)
 # =============================================================================
 
 def verify_counterexamples():
     ce = {}
-    # CE-R2-1: ST-Softmin FW on k-zero-clique -> (3/2)^k - 5/4
+    # CE-1: ST-Softmin FW on k-zero-clique -> (3/2)^k - 5/4
     ce1 = {}
     for k in [3, 4, 8, 12, 16]:
         D0 = torch.zeros((k, k), dtype=torch.float64, requires_grad=True)
@@ -153,7 +153,7 @@ def verify_counterexamples():
         ce1[f"k={k}"] = {"autograd": emp, "closed_form": pred, "abs_err": abs(emp - pred)}
     ce["CE_R2_1_ST_FW"] = ce1
 
-    # CE-R2-2: Log-Mean-Exp +tau*ln(R+1) vs Sparsemax-Tropical 0.0000
+    # CE-2: Log-Mean-Exp +tau*ln(R+1) vs Sparsemax-Tropical 0.0000
     ce2 = {}
     for R in [10, 100, 1000]:
         c = torch.cat([torch.zeros(1, dtype=torch.float64), torch.full((R,), 10.0, dtype=torch.float64)])
@@ -169,7 +169,7 @@ def verify_counterexamples():
         }
     ce["CE_R2_2_LME_vs_SpTrop"] = ce2
 
-    # CE-R2-3a: Sparsemax-Tropical non-associativity at tau=1
+    # CE-3a: Sparsemax-Tropical non-associativity at tau=1
     a = sp_min(torch.tensor([sp_min(torch.tensor([0.0, 0.0], dtype=torch.float64), 1.0), 0.5], dtype=torch.float64), 1.0).item()
     b = sp_min(torch.tensor([0.0, sp_min(torch.tensor([0.0, 0.5], dtype=torch.float64), 1.0)], dtype=torch.float64), 1.0).item()
     s = sp_min(torch.tensor([0.0, 0.0, 0.5], dtype=torch.float64), 1.0).item()
@@ -179,7 +179,7 @@ def verify_counterexamples():
         "simultaneous": s, "sim_exact": -0.25,
     }
 
-    # CE-R2-3b: Additive Horn body 2^L explosion on diamond Horn chain vs Idempotent Sp-HTMA <= 1.0
+    # CE-3b: Additive Horn body 2^L explosion on diamond Horn chain vs Idempotent Sp-HTMA <= 1.0
     ce3b = {}
     for L in [4, 8, 12]:
         # Diamond chain: x_{t+1,0} = (x_{t,0} AND x_{t,1}), x_{t+1,1} = (x_{t,0} AND x_{t,1})
@@ -199,8 +199,8 @@ def verify_counterexamples():
         grad_sp = float(x0_sp.grad.sum().item())
         ce3b[f"L={L}"] = {"additive_body_grad_sum": grad_add, "exact_2^L": float(2 ** L), "sp_htma_grad_sum": grad_sp}
     ce["CE_R2_3b_diamond_horn"] = ce3b
-    print("[Part A1] Verified CE-R2-1 (max err=%.2e), CE-R2-2 (R=1000 LME=+%.4f vs Sp=+%.4f), "
-          "CE-R2-3b (L=12 Add=%.1f vs Sp=%.4f)" % (
+    print("[Part A1] Verified CE-1 (max err=%.2e), CE-2 (R=1000 LME=+%.4f vs Sp=+%.4f), "
+          "CE-3b (L=12 Add=%.1f vs Sp=%.4f)" % (
               max(v["abs_err"] for v in ce1.values()),
               ce2["R=1000"]["LME_val"], ce2["R=1000"]["SpTrop_val"],
               ce3b["L=12"]["additive_body_grad_sum"], ce3b["L=12"]["sp_htma_grad_sum"],
